@@ -303,5 +303,11 @@
   "boundary": "Requiere Bun 1.1+ y solo admite macOS y Linux (Windows no está probado); en la primera ejecución instala un ffmpeg estático en el directorio de la skill; reconstruye con el CSS, Framer Motion, GSAP o three.js existentes en el proyecto y busca igualar el movimiento, no la apariencia; suele iterar de 2 a 5 rondas e informa de las diferencias restantes; recrear el movimiento de otros sitios no concede derechos sobre sus diseños, marcas ni materiales, así que verifica los permisos antes de usarlo comercialmente.",
   "license_label": "MIT",
   "license_note": "La LICENSE raíz del repositorio es MIT; el ffmpeg estático instalado con la skill y las marcas y materiales de los sitios de referencia tienen sus propias licencias, y MIT no concede derechos sobre esos sitios."
+ },
+ "Orkas-AI/Orkas": {
+  "description": "En un espacio de trabajo local de escritorio, UIDesigner convierte requisitos de producto, capturas de pantalla o referencias de Figma en prototipos de interfaz HTML editables.",
+  "boundary": "La versión de código abierto permite crear prototipos en local. Los proyectos compartidos, la sincronización en la nube y la publicación de aplicaciones web forman parte de la edición empaquetada. Los modelos y los materiales de referencia tienen sus propias condiciones.",
+  "license_label": "MIT",
+  "license_note": "Se verificó la licencia MIT del repositorio público. No cubre automáticamente los modelos externos ni los materiales de referencia."
  }
 }

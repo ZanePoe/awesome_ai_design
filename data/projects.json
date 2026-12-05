@@ -1512,5 +1512,37 @@
     ],
     "evidence_commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
     "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/NiazMorshed2007/reanimate/blob/3f7a55a2986a84ca2173e86ee9127eefe31d046d/LICENSE", "note": "仓库根 LICENSE 为 MIT；随技能安装的静态 ffmpeg 与被复刻站点的品牌、素材各有许可，MIT 不授予参考站点任何权利。"}
+  },
+  {
+    "repo": "Orkas-AI/Orkas",
+    "name": "Orkas",
+    "category": "studios",
+    "scope": "core",
+    "description": "在本地桌面工作区中，使用 UIDesigner 将产品需求、截图或 Figma 参考素材转化为可编辑的 HTML 界面原型。",
+    "boundary": "开源版支持本地原型工作流；共享项目、云同步和网页应用发布由打包版提供。模型与参考素材仍适用各自的条款。",
+    "baseline": false,
+    "reviewed_at": "2026-12-05",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 54,
+        "url": "https://github.com/Orkas-AI/Orkas/blob/6702f709d654478385146db8f9dfe86016360eb1/README.md#L54",
+        "note": "官方文档核实 UIDesigner 的输入与可编辑 HTML 交付；未实机测试。"
+      },
+      {
+        "path": "README.md",
+        "line": 91,
+        "url": "https://github.com/Orkas-AI/Orkas/blob/6702f709d654478385146db8f9dfe86016360eb1/README.md#L91",
+        "note": "官方文档区分开源版能力和打包版独有功能。"
+      }
+    ],
+    "evidence_commit": "6702f709d654478385146db8f9dfe86016360eb1",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/Orkas-AI/Orkas/blob/6702f709d654478385146db8f9dfe86016360eb1/LICENSE",
+      "note": "核对公开仓库的 MIT 许可。代码许可不自动覆盖外部模型或参考素材。"
+    }
   }
 ]
