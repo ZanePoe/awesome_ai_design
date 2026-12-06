@@ -12,7 +12,7 @@
 
 ## वर्तमान संग्रह
 
-**कुल 47 प्रोजेक्ट, जिनमें 4 उपयोगकर्ता संदर्भ प्रोजेक्ट हैं और 43 इस दौर में जोड़े गए।** फ़ंक्शन सत्यापन: 2026-12-03; मीट्रिक स्नैपशॉट: `2026-12-05T11:10:05+00:00` (UTC)।
+**कुल 47 प्रोजेक्ट, जिनमें 4 उपयोगकर्ता संदर्भ प्रोजेक्ट हैं और 43 इस दौर में जोड़े गए।** फ़ंक्शन सत्यापन: 2026-12-03; मीट्रिक स्नैपशॉट: `2026-12-06T10:51:47+00:00` (UTC)।
 
 हर श्रेणी में पहले मेंटेनेंस स्थिति के अनुसार लेयर बनाई जाती है, फिर star (40%), 90 दिन की डिफ़ॉल्ट-ब्रांच कमिट (35%) और नवीनतम कमिट (25%) मिलाकर क्रम तय होता है। मेंटेनेंस स्कोर डिज़ाइन की गुणवत्ता, मॉडल की क्षमता, एक्सेसिबिलिटी या प्रोडक्शन परिपक्वता को नहीं दर्शाता।
 
@@ -22,18 +22,18 @@
 
 | प्रोजेक्ट | भूमिका | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर |
 | --- | --- | --- | --- | --- | --- |
-| [Impeccable](https://github.com/pbakaus/impeccable) | coding agent के लिए डिज़ाइन शब्दावली, रिफ़ाइन, क्रिटिक और रिव्यू कमांड, मौजूदा UI को इटेरेट करने हेतु। | 122,254 | 2,715 | 2026-12-05 | 99.9 |
-| [Penpot](https://github.com/penpot/penpot) | सेल्फ-होस्ट-योग्य कोलैबोरेटिव डिज़ाइन प्लेटफ़ॉर्म; डिज़ाइन token, कंपोनेंट और MCP इंटरफ़ेस से डिज़ाइन और कोड जोड़ता है। | 63,171 | 1,701 | 2026-12-04 | 98.2 |
-| [OpenDesign](https://github.com/nexu-io/open-design) | लोकल AI coding agent या OpenDesign Cloud से डिज़ाइन सिस्टम का पालन करने वाले प्रोटोटाइप बनाएँ, फिर टीम वर्कबेंच में साझा और इटेरेट करें। | 111,107 | 364 | 2026-12-03 | 97.7 |
-| [Diagram Design](https://github.com/cathrynlavery/diagram-design) | आर्किटेक्चर, फ़्लो, डेटा आदि डॉयाग्राम को ब्रांड स्टाइल वाले सेल्फ-कंटेन्ड HTML/SVG में आउटपुट करता है। | 79,351 | 386 | 2026-12-01 | 96.8 |
-| [OpenPencil (open-pencil)](https://github.com/open-pencil/open-pencil) | AI, CLI और MCP वाला प्रोग्रामेबल डिज़ाइन एडिटर, जो .fig और .pen फ़ाइलें खोल सकता है। | 10,330 | 1,728 | 2026-12-05 | 92.0 |
-| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | एक ही skill, design-taste-frontend (tasteskill 2.5.1): coding agent को एक design system से figma.com और x.ai स्तर की कंपनी-साइट बनवाती है, फिर headless Chrome में चार breakpoints पर नतीजा जाँचती है। | 125,765 | 167 | 2026-11-26 | 91.6 |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | कई फ्रंटएंड टेकस्टैक के लिए शैली, रंग, टाइपोग्राफ़ी और डिज़ाइन सिस्टम सुझाव देने वाला Agent Skill। | 158,993 | 97 | 2026-12-05 | 90.7 |
-| [OpenPencil (ZSeven-W)](https://github.com/ZSeven-W/openpencil) | नेचुरल लैंग्वेज को कैनवास पर संपादन-योग्य UI में बदलता है; कई Agent के साथ समानांतर डिज़ाइन और MCP ऑपरेशन सपोर्ट करता है। | 7,445 | 782 | 2026-11-25 | 88.3 |
-| [Onlook](https://github.com/onlook-dev/onlook) | लोकल-फर्स्ट कोड विज़ुअल एडिटर, जिसमें Claude Code या Codex जैसे मौजूदा Agent प्रोजेक्ट के भीतर काम करते हैं। | 28,174 | 107 | 2026-12-05 | 86.9 |
-| [Hallmark](https://github.com/Nutlope/hallmark) | Together AI की anti-AI-slop design skill: पचास material themes में से तीन बाँटती है, पेज को प्रोडक्ट के काम के अनुसार बनाती है, और contrast, focus, reduced motion, गढ़े तथ्य व टूटे मोबाइल layout पर Floor/Reflex स्तर के gates लगाती है। | 67,071 | 146 | 2026-11-11 | 85.9 |
-| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | OpenDesign के डिज़ाइन Skills, ब्रांड डिज़ाइन सिस्टम और उदाहरण coding agent के अंदर इस्तेमाल के लिए पोर्ट करता है। | 1,238 | 478 | 2026-12-02 | 83.7 |
-| [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | लोकल डेस्कटॉप डिज़ाइन Agent जो prompt को प्रीव्यू-योग्य डिज़ाइन आउटपुट में बदलता है और अपना चुना गया मॉडल जोड़ने देता है। | 8,320 | 150 | 2026-11-28 | 82.7 |
+| [Impeccable](https://github.com/pbakaus/impeccable) | coding agent के लिए डिज़ाइन शब्दावली, रिफ़ाइन, क्रिटिक और रिव्यू कमांड, मौजूदा UI को इटेरेट करने हेतु। | 122,725 | 2,751 | 2026-12-06 | 99.9 |
+| [Penpot](https://github.com/penpot/penpot) | सेल्फ-होस्ट-योग्य कोलैबोरेटिव डिज़ाइन प्लेटफ़ॉर्म; डिज़ाइन token, कंपोनेंट और MCP इंटरफ़ेस से डिज़ाइन और कोड जोड़ता है। | 63,211 | 1,687 | 2026-12-05 | 98.2 |
+| [Diagram Design](https://github.com/cathrynlavery/diagram-design) | आर्किटेक्चर, फ़्लो, डेटा आदि डॉयाग्राम को ब्रांड स्टाइल वाले सेल्फ-कंटेन्ड HTML/SVG में आउटपुट करता है। | 79,716 | 377 | 2026-12-05 | 97.5 |
+| [OpenDesign](https://github.com/nexu-io/open-design) | लोकल AI coding agent या OpenDesign Cloud से डिज़ाइन सिस्टम का पालन करने वाले प्रोटोटाइप बनाएँ, फिर टीम वर्कबेंच में साझा और इटेरेट करें। | 111,226 | 361 | 2026-12-03 | 97.4 |
+| [OpenPencil (open-pencil)](https://github.com/open-pencil/open-pencil) | AI, CLI और MCP वाला प्रोग्रामेबल डिज़ाइन एडिटर, जो .fig और .pen फ़ाइलें खोल सकता है। | 10,345 | 1,713 | 2026-12-06 | 92.1 |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | एक ही skill, design-taste-frontend (tasteskill 2.5.1): coding agent को एक design system से figma.com और x.ai स्तर की कंपनी-साइट बनवाती है, फिर headless Chrome में चार breakpoints पर नतीजा जाँचती है। | 126,180 | 167 | 2026-11-26 | 91.4 |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | कई फ्रंटएंड टेकस्टैक के लिए शैली, रंग, टाइपोग्राफ़ी और डिज़ाइन सिस्टम सुझाव देने वाला Agent Skill। | 159,656 | 98 | 2026-12-06 | 90.8 |
+| [OpenPencil (ZSeven-W)](https://github.com/ZSeven-W/openpencil) | नेचुरल लैंग्वेज को कैनवास पर संपादन-योग्य UI में बदलता है; कई Agent के साथ समानांतर डिज़ाइन और MCP ऑपरेशन सपोर्ट करता है। | 7,447 | 771 | 2026-11-25 | 88.0 |
+| [Onlook](https://github.com/onlook-dev/onlook) | लोकल-फर्स्ट कोड विज़ुअल एडिटर, जिसमें Claude Code या Codex जैसे मौजूदा Agent प्रोजेक्ट के भीतर काम करते हैं। | 28,195 | 109 | 2026-12-06 | 87.0 |
+| [Hallmark](https://github.com/Nutlope/hallmark) | Together AI की anti-AI-slop design skill: पचास material themes में से तीन बाँटती है, पेज को प्रोडक्ट के काम के अनुसार बनाती है, और contrast, focus, reduced motion, गढ़े तथ्य व टूटे मोबाइल layout पर Floor/Reflex स्तर के gates लगाती है। | 67,516 | 146 | 2026-11-11 | 85.7 |
+| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | OpenDesign के डिज़ाइन Skills, ब्रांड डिज़ाइन सिस्टम और उदाहरण coding agent के अंदर इस्तेमाल के लिए पोर्ट करता है। | 1,238 | 478 | 2026-12-02 | 83.4 |
+| [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | लोकल डेस्कटॉप डिज़ाइन Agent जो prompt को प्रीव्यू-योग्य डिज़ाइन आउटपुट में बदलता है और अपना चुना गया मॉडल जोड़ने देता है। | 8,324 | 150 | 2026-11-28 | 82.4 |
 
 ## श्रेणी सूची
 
@@ -56,83 +56,83 @@
 
 | प्रोजेक्ट | भूमिका | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenDesign](https://github.com/nexu-io/open-design) · ★उपयोगकर्ता संदर्भ | लोकल AI coding agent या OpenDesign Cloud से डिज़ाइन सिस्टम का पालन करने वाले प्रोटोटाइप बनाएँ, फिर टीम वर्कबेंच में साझा और इटेरेट करें। | 111,107 | 364 | 2026-12-03 | 97.7 | Apache-2.0 |
-| [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | लोकल डेस्कटॉप डिज़ाइन Agent जो prompt को प्रीव्यू-योग्य डिज़ाइन आउटपुट में बदलता है और अपना चुना गया मॉडल जोड़ने देता है। | 8,320 | 150 | 2026-11-28 | 82.7 | MIT |
-| [GitHub Replica](https://github.com/github/replica) · ★उपयोगकर्ता संदर्भ | टीम के मौजूदा कंपोनेंट, पैटर्न और डिज़ाइन गाइडेंश का उपयोग कर GitHub Copilot से इंटरैक्टिव प्रोटोटाइप बनाकर इटेरेट करें। | 456 | 173 | 2026-12-04 | 75.1 | MIT |
-| [LangChain Content Studio](https://github.com/langchain-ai/design-agent) | टीम के लिए ब्रांड डिज़ाइन Agent जो Slack से सामग्री और requirements लेता है और फ्लैट ग्राफ़िक्स, प्रेज़ेंटेशन या डायनामिक कंटेंट डिलीवर करता है। | 800 | 80 | 2026-12-03 | 72.4 | Apache-2.0 |
-| [fx0](https://github.com/vercel-labs/fx0) | libfx पर आधारित हल्का डिज़ाइन Agent, जो नेचुरल लैंग्वेज से इटेरेशन करता है और सिंगल-फ़ाइल HTML पेज एक्सपोर्ट करता है। | 451 | 134 | 2026-11-18 | 69.5 | Apache-2.0 |
+| [OpenDesign](https://github.com/nexu-io/open-design) · ★उपयोगकर्ता संदर्भ | लोकल AI coding agent या OpenDesign Cloud से डिज़ाइन सिस्टम का पालन करने वाले प्रोटोटाइप बनाएँ, फिर टीम वर्कबेंच में साझा और इटेरेट करें। | 111,226 | 361 | 2026-12-03 | 97.4 | Apache-2.0 |
+| [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | लोकल डेस्कटॉप डिज़ाइन Agent जो prompt को प्रीव्यू-योग्य डिज़ाइन आउटपुट में बदलता है और अपना चुना गया मॉडल जोड़ने देता है। | 8,324 | 150 | 2026-11-28 | 82.4 | MIT |
+| [GitHub Replica](https://github.com/github/replica) · ★उपयोगकर्ता संदर्भ | टीम के मौजूदा कंपोनेंट, पैटर्न और डिज़ाइन गाइडेंश का उपयोग कर GitHub Copilot से इंटरैक्टिव प्रोटोटाइप बनाकर इटेरेट करें। | 459 | 173 | 2026-12-04 | 74.9 | MIT |
+| [LangChain Content Studio](https://github.com/langchain-ai/design-agent) | टीम के लिए ब्रांड डिज़ाइन Agent जो Slack से सामग्री और requirements लेता है और फ्लैट ग्राफ़िक्स, प्रेज़ेंटेशन या डायनामिक कंटेंट डिलीवर करता है। | 805 | 83 | 2026-12-06 | 73.2 | Apache-2.0 |
+| [fx0](https://github.com/vercel-labs/fx0) | libfx पर आधारित हल्का डिज़ाइन Agent, जो नेचुरल लैंग्वेज से इटेरेशन करता है और सिंगल-फ़ाइल HTML पेज एक्सपोर्ट करता है। | 451 | 134 | 2026-11-18 | 69.3 | Apache-2.0 |
 
 ### संपादन-योग्य कैनवास और वेक्टर डिज़ाइन
 
 | प्रोजेक्ट | भूमिका | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Penpot](https://github.com/penpot/penpot) | सेल्फ-होस्ट-योग्य कोलैबोरेटिव डिज़ाइन प्लेटफ़ॉर्म; डिज़ाइन token, कंपोनेंट और MCP इंटरफ़ेस से डिज़ाइन और कोड जोड़ता है। | 63,171 | 1,701 | 2026-12-04 | 98.2 | MPL-2.0 |
-| [OpenPencil (open-pencil)](https://github.com/open-pencil/open-pencil) | AI, CLI और MCP वाला प्रोग्रामेबल डिज़ाइन एडिटर, जो .fig और .pen फ़ाइलें खोल सकता है। | 10,330 | 1,728 | 2026-12-05 | 92.0 | MIT |
-| [OpenPencil (ZSeven-W)](https://github.com/ZSeven-W/openpencil) | नेचुरल लैंग्वेज को कैनवास पर संपादन-योग्य UI में बदलता है; कई Agent के साथ समानांतर डिज़ाइन और MCP ऑपरेशन सपोर्ट करता है। | 7,445 | 782 | 2026-11-25 | 88.3 | MIT |
-| [Onlook](https://github.com/onlook-dev/onlook) | लोकल-फर्स्ट कोड विज़ुअल एडिटर, जिसमें Claude Code या Codex जैसे मौजूदा Agent प्रोजेक्ट के भीतर काम करते हैं। | 28,174 | 107 | 2026-12-05 | 86.9 | Apache-2.0 |
-| [Velloo](https://github.com/velloo-design/velloo) | coding agent मौजूदा ऐप कंपोनेंट से लोकल कैनवास पर कई दिशाएँ एक्सप्लोर करता है, फिर चुना गया डिज़ाइन ऐप में वापस लिखता है। | 11 | 201 | 2026-12-04 | 63.3 | Apache-2.0 |
+| [Penpot](https://github.com/penpot/penpot) | सेल्फ-होस्ट-योग्य कोलैबोरेटिव डिज़ाइन प्लेटफ़ॉर्म; डिज़ाइन token, कंपोनेंट और MCP इंटरफ़ेस से डिज़ाइन और कोड जोड़ता है। | 63,211 | 1,687 | 2026-12-05 | 98.2 | MPL-2.0 |
+| [OpenPencil (open-pencil)](https://github.com/open-pencil/open-pencil) | AI, CLI और MCP वाला प्रोग्रामेबल डिज़ाइन एडिटर, जो .fig और .pen फ़ाइलें खोल सकता है। | 10,345 | 1,713 | 2026-12-06 | 92.1 | MIT |
+| [OpenPencil (ZSeven-W)](https://github.com/ZSeven-W/openpencil) | नेचुरल लैंग्वेज को कैनवास पर संपादन-योग्य UI में बदलता है; कई Agent के साथ समानांतर डिज़ाइन और MCP ऑपरेशन सपोर्ट करता है। | 7,447 | 771 | 2026-11-25 | 88.0 | MIT |
+| [Onlook](https://github.com/onlook-dev/onlook) | लोकल-फर्स्ट कोड विज़ुअल एडिटर, जिसमें Claude Code या Codex जैसे मौजूदा Agent प्रोजेक्ट के भीतर काम करते हैं। | 28,195 | 109 | 2026-12-06 | 87.0 | Apache-2.0 |
+| [Velloo](https://github.com/velloo-design/velloo) | coding agent मौजूदा ऐप कंपोनेंट से लोकल कैनवास पर कई दिशाएँ एक्सप्लोर करता है, फिर चुना गया डिज़ाइन ऐप में वापस लिखता है। | 11 | 199 | 2026-12-04 | 63.0 | Apache-2.0 |
 
 ### फ्रंटएंड डिज़ाइन, मोशन और समीक्षा Skills
 
 | प्रोजेक्ट | भूमिका | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Impeccable](https://github.com/pbakaus/impeccable) | coding agent के लिए डिज़ाइन शब्दावली, रिफ़ाइन, क्रिटिक और रिव्यू कमांड, मौजूदा UI को इटेरेट करने हेतु। | 122,254 | 2,715 | 2026-12-05 | 99.9 | Apache-2.0 |
-| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | एक ही skill, design-taste-frontend (tasteskill 2.5.1): coding agent को एक design system से figma.com और x.ai स्तर की कंपनी-साइट बनवाती है, फिर headless Chrome में चार breakpoints पर नतीजा जाँचती है। | 125,765 | 167 | 2026-11-26 | 91.6 | MIT |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | कई फ्रंटएंड टेकस्टैक के लिए शैली, रंग, टाइपोग्राफ़ी और डिज़ाइन सिस्टम सुझाव देने वाला Agent Skill। | 158,993 | 97 | 2026-12-05 | 90.7 | MIT |
-| [Hallmark](https://github.com/Nutlope/hallmark) | Together AI की anti-AI-slop design skill: पचास material themes में से तीन बाँटती है, पेज को प्रोडक्ट के काम के अनुसार बनाती है, और contrast, focus, reduced motion, गढ़े तथ्य व टूटे मोबाइल layout पर Floor/Reflex स्तर के gates लगाती है। | 67,071 | 146 | 2026-11-11 | 85.9 | MIT |
-| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | OpenDesign के डिज़ाइन Skills, ब्रांड डिज़ाइन सिस्टम और उदाहरण coding agent के अंदर इस्तेमाल के लिए पोर्ट करता है। | 1,238 | 478 | 2026-12-02 | 83.7 | MIT |
-| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) · ★उपयोगकर्ता संदर्भ | डिज़ाइनरों और इंजीनियरों के लिए UI व मोशन Skills — मोशन चयन, समीक्षा और परफ़ॉर्मेंस सुधार। | 62,862 | 23 | 2026-12-02 | 80.5 | MIT |
-| [Jakub Krehel Skills](https://github.com/jakubkrehel/skills) | सोलह interface-engineering skills: better-interface, better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout व better-writing स्क्रीन की समीक्षा-सुधार करते हैं, interface-review branch व pull request जाँचता है, break/state-machine/variant घटकों को stress-test करते हैं, और build-design Figma फ़ाइल या डिज़ाइन इमेज से लागू करता है। | 13,583 | 85 | 2026-11-19 | 79.0 | MIT |
-| [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) · लाइसेंस चेतावनी | brief से डिलीवरेबल SVG और ब्रांड-गाइडलाइन तक ले जाने वाली logo-design skill, 1,400+ असली logos के संदर्भ-पुस्तकालय, ज्यामिति और optical सुधार नियमों तथा बिना-निर्भरता Python जाँच उपकरणों के साथ। | 8,549 | 32 | 2026-11-13 | 70.8 | MIT (कोड और skills) + थर्ड-पार्टी ट्रेडमार्क वाला logo पुस्तकालय छोड़कर |
-| [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) | उन छोटे विवरणों पर केंद्रित एजेंट skill जो इंटरफ़ेस को बेहतर महसूस कराते हैं: एनिमेशन, टाइपोग्राफी, icons, hover अवस्थाएँ, optical संरेखण और concentric radius; एक skills CLI कमांड से इंस्टॉल। | 4,465 | 4 | 2026-12-02 | 62.3 | MIT |
-| [reanimate](https://github.com/NiazMorshed2007/reanimate) | वेब motion की reverse engineering के लिए Claude Code skill: संदर्भ साइट, screen recording या GIF रिकॉर्ड करती है, फ्रेम-दर-फ्रेम timing, easing और stagger तालिकाएँ बनाती है, परियोजना के मौजूदा CSS, Framer Motion, GSAP या three.js से उसे फिर बनाती है, फिर pixels और timing की तुलना के लिए दोबारा रिकॉर्ड करती है। | 3,251 | 20 | 2026-10-31 | 62.2 | MIT |
-| [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) | LottieFiles की सामान्य motion-design skill: कोड लिखने से पहले timing, easing, choreography और भावनात्मक उद्देश्य तय करती है; इसमें 8-चरण की checklist, motion archetypes, duration/easing lookup tables और Disney के 12 सिद्धांतों का UI-केंद्रित रूप शामिल है। | 4,155 | 5 | 2026-11-19 | 60.0 | MIT |
-| [cc-skills](https://github.com/samber/cc-skills) | एजेंट skills का बहु-विषय संग्रह, मांग पर लोड होने वाला; इसकी frontend-design-deslop skill वेब frontends से सामान्य AI-छवि हटाती है। | 372 | 7 | 2026-12-01 | 56.2 | MIT |
-| [Better Design](https://github.com/Moddingflow/better-design) | कोडिंग एजेंट्स के लिए दोहराने-योग्य इंटरफ़ेस-डिज़ाइन प्रक्रिया: उत्पाद-विशिष्ट art direction, साझा DESIGN.md, मापी हुई टाइपोग्राफी और नियंत्रण-विनिर्देश, साथ में validation scripts और चलती demo। | 119 | 9 | 2026-10-27 | 45.8 | MIT |
-| [Scroll World](https://github.com/oso95/scroll-world) | किसी भी ब्रांड को scroll-नियंत्रित «दुनिया में उड़ान» landing page बनाता है: AI से बने isometric दृश्य-stills और camera-flight clips फ़्रेम-लॉक होकर एक बिना-कट long take बनते हैं, और scroll केवल timeline चलाता है। | 11,569 | 0 | 2026-07-29 | 38.5 | MIT |
-| [Frontend AI Skills](https://github.com/JustineBijuPaul/frontend-ai-skills) | मॉड्यूलर फ्रंटएंड Skills, ज़रूरत पर लोड होने वाले — मोशन, इंटरैक्शन और एक्सेसिबिलिटी जैसे विषय। | 13 | 0 | 2026-09-04 | 18.2 | MIT |
+| [Impeccable](https://github.com/pbakaus/impeccable) | coding agent के लिए डिज़ाइन शब्दावली, रिफ़ाइन, क्रिटिक और रिव्यू कमांड, मौजूदा UI को इटेरेट करने हेतु। | 122,725 | 2,751 | 2026-12-06 | 99.9 | Apache-2.0 |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | एक ही skill, design-taste-frontend (tasteskill 2.5.1): coding agent को एक design system से figma.com और x.ai स्तर की कंपनी-साइट बनवाती है, फिर headless Chrome में चार breakpoints पर नतीजा जाँचती है। | 126,180 | 167 | 2026-11-26 | 91.4 | MIT |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | कई फ्रंटएंड टेकस्टैक के लिए शैली, रंग, टाइपोग्राफ़ी और डिज़ाइन सिस्टम सुझाव देने वाला Agent Skill। | 159,656 | 98 | 2026-12-06 | 90.8 | MIT |
+| [Hallmark](https://github.com/Nutlope/hallmark) | Together AI की anti-AI-slop design skill: पचास material themes में से तीन बाँटती है, पेज को प्रोडक्ट के काम के अनुसार बनाती है, और contrast, focus, reduced motion, गढ़े तथ्य व टूटे मोबाइल layout पर Floor/Reflex स्तर के gates लगाती है। | 67,516 | 146 | 2026-11-11 | 85.7 | MIT |
+| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | OpenDesign के डिज़ाइन Skills, ब्रांड डिज़ाइन सिस्टम और उदाहरण coding agent के अंदर इस्तेमाल के लिए पोर्ट करता है। | 1,238 | 478 | 2026-12-02 | 83.4 | MIT |
+| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) · ★उपयोगकर्ता संदर्भ | डिज़ाइनरों और इंजीनियरों के लिए UI व मोशन Skills — मोशन चयन, समीक्षा और परफ़ॉर्मेंस सुधार। | 63,111 | 23 | 2026-12-02 | 80.3 | MIT |
+| [Jakub Krehel Skills](https://github.com/jakubkrehel/skills) | सोलह interface-engineering skills: better-interface, better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout व better-writing स्क्रीन की समीक्षा-सुधार करते हैं, interface-review branch व pull request जाँचता है, break/state-machine/variant घटकों को stress-test करते हैं, और build-design Figma फ़ाइल या डिज़ाइन इमेज से लागू करता है। | 13,668 | 85 | 2026-11-19 | 78.8 | MIT |
+| [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) · लाइसेंस चेतावनी | brief से डिलीवरेबल SVG और ब्रांड-गाइडलाइन तक ले जाने वाली logo-design skill, 1,400+ असली logos के संदर्भ-पुस्तकालय, ज्यामिति और optical सुधार नियमों तथा बिना-निर्भरता Python जाँच उपकरणों के साथ। | 8,603 | 32 | 2026-11-13 | 70.6 | MIT (कोड और skills) + थर्ड-पार्टी ट्रेडमार्क वाला logo पुस्तकालय छोड़कर |
+| [reanimate](https://github.com/NiazMorshed2007/reanimate) | वेब motion की reverse engineering के लिए Claude Code skill: संदर्भ साइट, screen recording या GIF रिकॉर्ड करती है, फ्रेम-दर-फ्रेम timing, easing और stagger तालिकाएँ बनाती है, परियोजना के मौजूदा CSS, Framer Motion, GSAP या three.js से उसे फिर बनाती है, फिर pixels और timing की तुलना के लिए दोबारा रिकॉर्ड करती है। | 3,388 | 20 | 2026-10-31 | 62.1 | MIT |
+| [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) | उन छोटे विवरणों पर केंद्रित एजेंट skill जो इंटरफ़ेस को बेहतर महसूस कराते हैं: एनिमेशन, टाइपोग्राफी, icons, hover अवस्थाएँ, optical संरेखण और concentric radius; एक skills CLI कमांड से इंस्टॉल। | 4,485 | 4 | 2026-12-02 | 62.1 | MIT |
+| [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) | LottieFiles की सामान्य motion-design skill: कोड लिखने से पहले timing, easing, choreography और भावनात्मक उद्देश्य तय करती है; इसमें 8-चरण की checklist, motion archetypes, duration/easing lookup tables और Disney के 12 सिद्धांतों का UI-केंद्रित रूप शामिल है। | 4,192 | 5 | 2026-11-19 | 59.8 | MIT |
+| [cc-skills](https://github.com/samber/cc-skills) | एजेंट skills का बहु-विषय संग्रह, मांग पर लोड होने वाला; इसकी frontend-design-deslop skill वेब frontends से सामान्य AI-छवि हटाती है। | 373 | 4 | 2026-12-01 | 53.3 | MIT |
+| [Better Design](https://github.com/Moddingflow/better-design) | कोडिंग एजेंट्स के लिए दोहराने-योग्य इंटरफ़ेस-डिज़ाइन प्रक्रिया: उत्पाद-विशिष्ट art direction, साझा DESIGN.md, मापी हुई टाइपोग्राफी और नियंत्रण-विनिर्देश, साथ में validation scripts और चलती demo। | 120 | 9 | 2026-10-27 | 45.7 | MIT |
+| [Scroll World](https://github.com/oso95/scroll-world) | किसी भी ब्रांड को scroll-नियंत्रित «दुनिया में उड़ान» landing page बनाता है: AI से बने isometric दृश्य-stills और camera-flight clips फ़्रेम-लॉक होकर एक बिना-कट long take बनते हैं, और scroll केवल timeline चलाता है। | 11,629 | 0 | 2026-07-29 | 38.4 | MIT |
+| [Frontend AI Skills](https://github.com/JustineBijuPaul/frontend-ai-skills) | मॉड्यूलर फ्रंटएंड Skills, ज़रूरत पर लोड होने वाले — मोशन, इंटरैक्शन और एक्सेसिबिलिटी जैसे विषय। | 13 | 0 | 2026-09-04 | 18.1 | MIT |
 
 ### डिज़ाइन सिस्टम और DESIGN.md
 
 | प्रोजेक्ट | भूमिका | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Stitch Design Skills](https://github.com/google-labs-code/stitch-skills) | Google Stitch के लिए आधिकारिक skills और plugins का संग्रह, Agent को उसकी डिज़ाइन फ़्लो से जोड़ता है। | 16,598 | 60 | 2026-12-04 | 81.7 | Apache-2.0 |
-| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | पुनउपयोग-योग्य DESIGN.md रेफ़रेंस डॉक्युमेंट का संग्रह; Agent को ब्रांड शैली, टाइपोग्राफ़ी, रंग और कंपोनेंट कन्वेंशन देता है। | 133,960 | 10 | 2026-12-02 | 77.8 | MIT |
-| [StyleSeed](https://github.com/bitjaru/styleseed) | प्रोडक्ट के लिए शुरुआती डिज़ाइन-सिस्टम बनाता है (लुक, पैलेट, टाइप-स्केल, स्पेसिंग, रेडियस, मोशन), निर्णय STYLESEED.md और CSS token में लॉक करता है, और 74 craft rules तथा 0-100 स्कोर्ड गेट से coding agent को हर स्क्रीन पर उनका पालन कराता है। | 1,083 | 100 | 2026-12-05 | 75.2 | MIT |
-| [Google DESIGN.md](https://github.com/google-labs-code/design.md) | विज़ुअल पहचान का विनिर्देश; मशीन-रीडेबल डिज़ाइन token और Agent-पठनीय डिज़ाइन सिद्धांत एक ही फ़ाइल में। | 29,512 | 9 | 2026-11-18 | 69.3 | Apache-2.0 |
-| [extract-design-system](https://github.com/arvindrk/extract-design-system) | किसी भी सार्वजनिक वेबसाइट से design tokens (रंग, टाइपोग्राफी, spacing, radius, छाया) की उलटी-इंजीनियरिंग करके W3C-संगत tokens.json और CSS custom properties की फ़ाइल बनाता है। | 368 | 0 | 2026-06-19 | 24.4 | MIT |
+| [Stitch Design Skills](https://github.com/google-labs-code/stitch-skills) | Google Stitch के लिए आधिकारिक skills और plugins का संग्रह, Agent को उसकी डिज़ाइन फ़्लो से जोड़ता है। | 16,855 | 64 | 2026-12-05 | 82.2 | Apache-2.0 |
+| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | पुनउपयोग-योग्य DESIGN.md रेफ़रेंस डॉक्युमेंट का संग्रह; Agent को ब्रांड शैली, टाइपोग्राफ़ी, रंग और कंपोनेंट कन्वेंशन देता है। | 135,337 | 10 | 2026-12-02 | 77.5 | MIT |
+| [StyleSeed](https://github.com/bitjaru/styleseed) | प्रोडक्ट के लिए शुरुआती डिज़ाइन-सिस्टम बनाता है (लुक, पैलेट, टाइप-स्केल, स्पेसिंग, रेडियस, मोशन), निर्णय STYLESEED.md और CSS token में लॉक करता है, और 74 craft rules तथा 0-100 स्कोर्ड गेट से coding agent को हर स्क्रीन पर उनका पालन कराता है। | 1,085 | 99 | 2026-12-05 | 74.9 | MIT |
+| [Google DESIGN.md](https://github.com/google-labs-code/design.md) | विज़ुअल पहचान का विनिर्देश; मशीन-रीडेबल डिज़ाइन token और Agent-पठनीय डिज़ाइन सिद्धांत एक ही फ़ाइल में। | 29,611 | 9 | 2026-11-18 | 69.1 | Apache-2.0 |
+| [extract-design-system](https://github.com/arvindrk/extract-design-system) | किसी भी सार्वजनिक वेबसाइट से design tokens (रंग, टाइपोग्राफी, spacing, radius, छाया) की उलटी-इंजीनियरिंग करके W3C-संगत tokens.json और CSS custom properties की फ़ाइल बनाता है। | 373 | 0 | 2026-06-19 | 24.4 | MIT |
 
 ### डिज़ाइन-टू-कोड और MCP ब्रिज
 
 | प्रोजेक्ट | भूमिका | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [AI Website Cloner Template](https://github.com/JCodesMore/ai-website-cloner-template) | coding agent को एक URL दें और वह साइट को संपादन-योग्य Next.js 16, shadcn/ui व Tailwind v4 कोड में चार चरणों से दोबारा बनाता है: map, observe, build, compare। | 40,655 | 21 | 2026-11-26 | 76.8 | MIT |
-| [Figma MCP आधिकारिक गाइड](https://github.com/figma/mcp-server-guide) · लाइसेंस चेतावनी | Figma की आधिकारिक ऑनबोर्डिंग गाइड; बताती है कि Agent डिज़ाइन कॉन्टेक्स्ट कैसे प्राप्त करते हैं और कुछ रिमोट राइट-वर्कफ़्लो कैसे चलते हैं। | 2,282 | 31 | 2026-12-03 | 70.9 | अपुष्ट |
-| [Screenshot to Code](https://github.com/abi/screenshot-to-code) | मॉडल से स्क्रीनशॉट, प्रोटोटाइप, Figma डिज़ाइन या स्क्रीन रिकॉर्डिंग को UI कोड में बदलता है। | 81,577 | 6 | 2026-11-15 | 70.3 | MIT |
-| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) | coding agent को Figma फ़ाइल का डिज़ाइन कॉन्टेक्स्ट देता है, मौजूदा UI को लागू करने में सहायता के लिए। | 16,385 | 0 | 2026-06-24 | 37.8 | MIT |
-| [Talk to Figma MCP](https://github.com/grab/cursor-talk-to-figma-mcp) | MCP सर्विस, Figma प्लगइन और WebSocket ब्रिज से Agent को Figma डिज़ाइन पढ़ने और बदलने देता है। | 7,146 | 0 | 2026-07-26 | 36.6 | MIT |
+| [AI Website Cloner Template](https://github.com/JCodesMore/ai-website-cloner-template) | coding agent को एक URL दें और वह साइट को संपादन-योग्य Next.js 16, shadcn/ui व Tailwind v4 कोड में चार चरणों से दोबारा बनाता है: map, observe, build, compare। | 40,737 | 21 | 2026-11-26 | 76.6 | MIT |
+| [Figma MCP आधिकारिक गाइड](https://github.com/figma/mcp-server-guide) · लाइसेंस चेतावनी | Figma की आधिकारिक ऑनबोर्डिंग गाइड; बताती है कि Agent डिज़ाइन कॉन्टेक्स्ट कैसे प्राप्त करते हैं और कुछ रिमोट राइट-वर्कफ़्लो कैसे चलते हैं। | 2,474 | 31 | 2026-12-03 | 70.9 | अपुष्ट |
+| [Screenshot to Code](https://github.com/abi/screenshot-to-code) | मॉडल से स्क्रीनशॉट, प्रोटोटाइप, Figma डिज़ाइन या स्क्रीन रिकॉर्डिंग को UI कोड में बदलता है। | 81,590 | 6 | 2026-11-15 | 70.1 | MIT |
+| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) | coding agent को Figma फ़ाइल का डिज़ाइन कॉन्टेक्स्ट देता है, मौजूदा UI को लागू करने में सहायता के लिए। | 16,389 | 0 | 2026-06-24 | 37.7 | MIT |
+| [Talk to Figma MCP](https://github.com/grab/cursor-talk-to-figma-mcp) | MCP सर्विस, Figma प्लगइन और WebSocket ब्रिज से Agent को Figma डिज़ाइन पढ़ने और बदलने देता है। | 7,146 | 0 | 2026-07-26 | 36.5 | MIT |
 
 ### डॉयाग्राम और विज़ुअल एक्सप्रेशन
 
 | प्रोजेक्ट | भूमिका | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Archify](https://github.com/tt-a1i/archify) · लाइसेंस चेतावनी | किसी विचार, प्रश्न या codebase को interactive HTML विज़ुअल बनाता है: 10 diagram प्रकार, 4 शैलियों में one-page उत्तर, architecture diagnosis और 1080p वीडियो सहित story walkthroughs; आउटपुट self-contained HTML है। | 103,468 | 2,836 | 2026-12-05 | 99.9 | Apache-2.0 + ऐतिहासिक MIT grants, DeepSeek Harness adapter MIT |
-| [Diagram Design](https://github.com/cathrynlavery/diagram-design) · ★उपयोगकर्ता संदर्भ | आर्किटेक्चर, फ़्लो, डेटा आदि डॉयाग्राम को ब्रांड स्टाइल वाले सेल्फ-कंटेन्ड HTML/SVG में आउटपुट करता है। | 79,351 | 386 | 2026-12-01 | 96.8 | MIT |
-| [Excalidraw MCP Server](https://github.com/yctimlin/mcp_excalidraw) | पढ़ने-संपादन-योग्य Excalidraw कैनवास देता है; CLI, Skill या MCP से डॉयाग्राम बदलकर सेव करें। | 2,720 | 34 | 2026-11-28 | 70.7 | MIT |
-| [Spotkit](https://github.com/Devesh-Shirsath/spotkit) | Claude Code skill जो feature विवरण को असली SVG में सार रूपक-चित्र बदलती है: पहले देखती है कि feature असल में क्या करता है और कौन-सा संबंध दर्शाता है, फिर 2-5 UI primitives और layout चुनती है। | 179 | 33 | 2026-10-08 | 51.0 | MIT |
+| [Archify](https://github.com/tt-a1i/archify) · लाइसेंस चेतावनी | किसी विचार, प्रश्न या codebase को interactive HTML विज़ुअल बनाता है: 10 diagram प्रकार, 4 शैलियों में one-page उत्तर, architecture diagnosis और 1080p वीडियो सहित story walkthroughs; आउटपुट self-contained HTML है। | 104,120 | 2,853 | 2026-12-06 | 100.0 | Apache-2.0 + ऐतिहासिक MIT grants, DeepSeek Harness adapter MIT |
+| [Diagram Design](https://github.com/cathrynlavery/diagram-design) · ★उपयोगकर्ता संदर्भ | आर्किटेक्चर, फ़्लो, डेटा आदि डॉयाग्राम को ब्रांड स्टाइल वाले सेल्फ-कंटेन्ड HTML/SVG में आउटपुट करता है। | 79,716 | 377 | 2026-12-05 | 97.5 | MIT |
+| [Excalidraw MCP Server](https://github.com/yctimlin/mcp_excalidraw) | पढ़ने-संपादन-योग्य Excalidraw कैनवास देता है; CLI, Skill या MCP से डॉयाग्राम बदलकर सेव करें। | 2,722 | 34 | 2026-11-28 | 70.4 | MIT |
+| [Spotkit](https://github.com/Devesh-Shirsath/spotkit) | Claude Code skill जो feature विवरण को असली SVG में सार रूपक-चित्र बदलती है: पहले देखती है कि feature असल में क्या करता है और कौन-सा संबंध दर्शाता है, फिर 2-5 UI primitives और layout चुनती है। | 180 | 33 | 2026-10-08 | 50.9 | MIT |
 
 ### ग्राफ़िक और इमेज डिज़ाइन
 
 | प्रोजेक्ट | भूमिका | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Vane GPT Image Skills](https://github.com/VaneAi888/vane-gpt-image-skills) | GPT Image skills का संग्रह, जिसमें 36 लेआउट वाला सिनेमाई पोस्टर-डिज़ाइनर भी है: फ़िल्म के मूड, कहानी और सामग्री से रचना व टाइपोग्राफ़िक पदानुक्रम चुनता है, और योजना, कॉपी-योग्य prompt या असली छवि देता है। | 1,795 | 53 | 2026-12-03 | 73.0 | MIT |
+| [Vane GPT Image Skills](https://github.com/VaneAi888/vane-gpt-image-skills) | GPT Image skills का संग्रह, जिसमें 36 लेआउट वाला सिनेमाई पोस्टर-डिज़ाइनर भी है: फ़िल्म के मूड, कहानी और सामग्री से रचना व टाइपोग्राफ़िक पदानुक्रम चुनता है, और योजना, कॉपी-योग्य prompt या असली छवि देता है। | 1,905 | 53 | 2026-12-03 | 72.9 | MIT |
 
 ### प्रस्तुति और दस्तावेज़ डिज़ाइन
 
 | प्रोजेक्ट | भूमिका | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [PPT Agent Skill](https://github.com/Akxan/ppt-agent-skill) | Claude Code skill जो एक प्रीमियम प्रस्तुति-स्टूडियो की प्रक्रिया दोहराती है: शोध, सामग्री-संग्रह, आउटलाइन, डेक-प्लान, HTML स्लाइड-डिज़ाइन, फिर SVG और संपादन-योग्य PPTX में पोस्ट-प्रोसेसिंग; एक वाक्य से डिलीवरेबल डेक। | 251 | 11 | 2026-11-18 | 53.9 | MIT |
-| [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | HTML प्रस्तुतियों के लिए coding-agent skill: inline CSS/JS वाली एकल फ़ाइलें और शून्य dependencies, deck बनने से पहले तीन style previews, PowerPoint से वेब रूपांतरण और PDF export script। | 33,805 | 0 | 2026-06-23 | 40.2 | MIT |
+| [PPT Agent Skill](https://github.com/Akxan/ppt-agent-skill) | Claude Code skill जो एक प्रीमियम प्रस्तुति-स्टूडियो की प्रक्रिया दोहराती है: शोध, सामग्री-संग्रह, आउटलाइन, डेक-प्लान, HTML स्लाइड-डिज़ाइन, फिर SVG और संपादन-योग्य PPTX में पोस्ट-प्रोसेसिंग; एक वाक्य से डिलीवरेबल डेक। | 251 | 11 | 2026-11-18 | 53.7 | MIT |
+| [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | HTML प्रस्तुतियों के लिए coding-agent skill: inline CSS/JS वाली एकल फ़ाइलें और शून्य dependencies, deck बनने से पहले तीन style previews, PowerPoint से वेब रूपांतरण और PDF export script। | 33,875 | 0 | 2026-06-23 | 40.2 | MIT |
 
 ### पेपर, बेंचमार्क और डेटासेट
 
@@ -146,7 +146,7 @@
 
 | प्रोजेक्ट | भूमिका | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [SuperDesign IDE एक्सटेंशन (पुराना संस्करण)](https://github.com/superdesigndev/superdesign) · संग्रहित/ऐतिहासिक · लाइसेंस चेतावनी | मूल ओपन कोड सुरक्षित रखता IDE UI-डिज़ाइन एक्सटेंशन; वर्तमान उसी नाम का उत्पाद अब वेब ऐप है। | 7,669 | 0 | 2026-06-29 | 35.3 | AGPL-3.0 + वाणिज्यिक नियम |
+| [SuperDesign IDE एक्सटेंशन (पुराना संस्करण)](https://github.com/superdesigndev/superdesign) · संग्रहित/ऐतिहासिक · लाइसेंस चेतावनी | मूल ओपन कोड सुरक्षित रखता IDE UI-डिज़ाइन एक्सटेंशन; वर्तमान उसी नाम का उत्पाद अब वेब ऐप है। | 7,671 | 0 | 2026-06-29 | 35.3 | AGPL-3.0 + वाणिज्यिक नियम |
 | [Penpot MCP (पुराना रिपॉज़िटरी)](https://github.com/penpot/penpot-mcp) · संग्रहित/ऐतिहासिक | इतिहास में स्वतंत्र इस रिपॉज़िटरी की सामग्री Penpot के मुख्य रिपॉज़िटरी के mcp डायरेक्टरी में शामिल हो चुकी है। | 538 | 0 | 2026-03-19 | 23.2 | MPL-2.0 |
 
 ## कैसे चुनें
