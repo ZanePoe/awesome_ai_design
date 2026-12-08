@@ -9,7 +9,7 @@ Generate design-system-compliant prototypes with a local coding agent or OpenDes
 
 - Category: Design agents and prototyping workbenches; Core candidate.
 - Scope boundary: Treat the local workflow, the managed Cloud and the Go plan separately; terms for models, templates and brand assets are counted separately.
-- Maintenance: Commits within the last 90 days; 43 commits in 30 days, 330 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 44 commits in 30 days, 310 commits in 90 days.
 - License: [Apache-2.0](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L30) · [Source 2](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L105).
 
@@ -19,7 +19,7 @@ Local desktop design agent that turns prompts into previewable design artifacts 
 
 - Category: Design agents and prototyping workbenches; Core candidate.
 - Scope boundary: A local workspace does not mean inference runs fully offline; concrete output formats and capabilities vary by model and release.
-- Maintenance: Commits within the last 90 days; 28 commits in 30 days, 157 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 29 commits in 30 days, 158 commits in 90 days.
 - License: [MIT](https://github.com/OpenCoworkAI/open-codesign/blob/1779bb5b0f15c734ff8ba06e2eb2463b5578e5b6/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/OpenCoworkAI/open-codesign/blob/1779bb5b0f15c734ff8ba06e2eb2463b5578e5b6/README.md#L7).
 
@@ -29,7 +29,7 @@ Generate and iterate interactive prototypes with GitHub Copilot using the team's
 
 - Category: Design agents and prototyping workbenches; Core candidate.
 - Scope boundary: The local flow depends on the GitHub Copilot app, Git and Node.js, officially listed for macOS/Linux; the optional Replica Hub is team-hosted.
-- Maintenance: Commits within the last 90 days; 85 commits in 30 days, 173 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 88 commits in 30 days, 176 commits in 90 days.
 - License: [MIT](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/LICENSE); Open license verified. MIT covers the project's own code; the root NOTICE.md lists SIL OFL 1.1 licenses for fonts such as Mona Sans.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L7) · [Source 2](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L53) · [Source 3](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/NOTICE.md#L3).
 
@@ -39,7 +39,7 @@ Brand design agent for teams that receives assets and requests from Slack and de
 
 - Category: Design agents and prototyping workbenches; Core candidate.
 - Scope boundary: The official Slack deployment path depends on Managed Deep Agents; open-source code does not mean the hosted service is free.
-- Maintenance: Commits within the last 90 days; 29 commits in 30 days, 83 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 31 commits in 30 days, 85 commits in 90 days.
 - License: [Apache-2.0](https://github.com/langchain-ai/design-agent/blob/8134d7ccdc3f91a0192d45499dc368e9f89d7910/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/langchain-ai/design-agent/blob/8134d7ccdc3f91a0192d45499dc368e9f89d7910/README.md#L26).
 
@@ -59,7 +59,7 @@ Self-hostable collaborative design platform with design tokens, components and a
 
 - Category: Editable canvas and vector design; Core candidate.
 - Scope boundary: The editor works standalone; the MCP is an integration capability, not a built-in generation model.
-- Maintenance: Commits within the last 90 days; 639 commits in 30 days, 1703 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 636 commits in 30 days, 1668 commits in 90 days.
 - License: [MPL-2.0](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/README.md#L47).
 
@@ -69,19 +69,9 @@ Programmable design editor with AI, CLI and MCP that opens .fig and .pen files.
 
 - Category: Editable canvas and vector design; Core candidate.
 - Scope boundary: Still under active development; node, font and file round-trip fidelity must be verified against real files; it is not the same repository as the similarly named ZSeven-W project.
-- Maintenance: Commits within the last 90 days; 757 commits in 30 days, 1728 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 732 commits in 30 days, 1735 commits in 90 days.
 - License: [MIT](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/README.md#L9).
-
-## [OpenPencil (AI-native vector design tool)](https://github.com/ZSeven-W/openpencil)
-
-Turns natural language into editable interfaces on the canvas, with parallel multi-agent design and MCP operations.
-
-- Category: Editable canvas and vector design; Core candidate.
-- Scope boundary: Model integration and framework export need to be verified item by item; it is a separate repository and is not merged with open-pencil for metrics.
-- Maintenance: Commits within the last 90 days; 181 commits in 30 days, 769 commits in 90 days.
-- License: [MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
-- Feature verified: 2026-11-18; [Source 1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44).
 
 ## [Onlook](https://github.com/onlook-dev/onlook)
 
@@ -89,9 +79,19 @@ Local-first visual code editor in which existing agents such as Claude Code or C
 
 - Category: Editable canvas and vector design; Core candidate.
 - Scope boundary: Does not ship its own model; the code license does not cover some branding, fonts and third-party assets in the repository.
-- Maintenance: Commits within the last 90 days; 114 commits in 30 days, 114 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 123 commits in 30 days, 123 commits in 90 days.
 - License: [Apache-2.0](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/LICENSE); Open license verified. Apache-2.0 covers the source code, but the README and NOTICE state that some fonts, logos and images are not included in the code grant.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L45) · [Source 2](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L148).
+
+## [OpenPencil (AI-native vector design tool)](https://github.com/ZSeven-W/openpencil)
+
+Turns natural language into editable interfaces on the canvas, with parallel multi-agent design and MCP operations.
+
+- Category: Editable canvas and vector design; Core candidate.
+- Scope boundary: Model integration and framework export need to be verified item by item; it is a separate repository and is not merged with open-pencil for metrics.
+- Maintenance: Commits within the last 90 days; 147 commits in 30 days, 764 commits in 90 days.
+- License: [MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
+- Feature verified: 2026-11-18; [Source 1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44).
 
 ## [Velloo](https://github.com/velloo-design/velloo)
 
@@ -99,7 +99,7 @@ Lets coding agents explore multiple directions on a local canvas using existing 
 
 - Category: Editable canvas and vector design; Core candidate.
 - Scope boundary: Aimed mainly at design iteration for existing apps; cross-framework support and actual write-back results are untested.
-- Maintenance: Commits within the last 90 days; 38 commits in 30 days, 187 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 43 commits in 30 days, 185 commits in 90 days.
 - License: [Apache-2.0](https://github.com/velloo-design/velloo/blob/8c1f140049bcc1db4e1d6d5c578eddcd2ef74e4a/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/velloo-design/velloo/blob/8c1f140049bcc1db4e1d6d5c578eddcd2ef74e4a/README.md#L12).
 
@@ -109,19 +109,9 @@ Design vocabulary, polish, critique and review commands for coding agents iterat
 
 - Category: Front-end design, motion and review Skills; Core candidate.
 - Scope boundary: Skill guidance and checks are not a human design review or an accessibility certification.
-- Maintenance: Commits within the last 90 days; 1827 commits in 30 days, 2759 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 2004 commits in 30 days, 2938 commits in 90 days.
 - License: [Apache-2.0](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/README.md#L3).
-
-## [Taste Skill](https://github.com/Leonxlnx/taste-skill)
-
-One skill, design-taste-frontend (tasteskill 2.5.1): it makes coding agents build company sites at the figma.com and x.ai level from a single design system, then checks the result in headless Chrome at four breakpoints.
-
-- Category: Front-end design, motion and review Skills; Core candidate.
-- Scope boundary: This repo now holds only that skill; high-end-visual-design, minimalist-ui and the imagegen family moved to the author's other repositories under the same install names. Scripts need Node 22+ and a local Chrome, Edge or Chromium, with optional ffmpeg for WebP output and the phone crop; nothing is installed and no API keys are needed, bundled Wikimedia Commons photos work offline while fetching more photos or icons uses the network. The figma.com / x.ai bar is the author's own goal, not a third-party benchmark, and the README carries sponsors plus promotion for the author's TasteCode desktop app and a no-official-token notice.
-- Maintenance: Commits within the last 90 days; 9 commits in 30 days, 167 commits in 90 days.
-- License: [MIT](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/LICENSE); Open license verified. Repo root LICENSE is MIT (Copyright 2026 Leonxlnx); bundled and fetched Wikimedia Commons photographs keep their own licences and attribution requirements, and the moved skill repos and the TasteCode app are licensed separately.
-- Feature verified: 2026-12-03; [Source 1](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L74) · [Source 2](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L99) · [Source 3](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L144) · [Source 4](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L167).
 
 ## [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
@@ -129,9 +119,19 @@ Agent Skill offering style, color, typography and design-system guidance across 
 
 - Category: Front-end design, motion and review Skills; Core candidate.
 - Scope boundary: Rules and generated results are a design starting point; accessibility and the final implementation still need testing.
-- Maintenance: Commits within the last 90 days; 60 commits in 30 days, 101 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 62 commits in 30 days, 105 commits in 90 days.
 - License: [MIT](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/README.md#L30).
+
+## [Taste Skill](https://github.com/Leonxlnx/taste-skill)
+
+One skill, design-taste-frontend (tasteskill 2.5.1): it makes coding agents build company sites at the figma.com and x.ai level from a single design system, then checks the result in headless Chrome at four breakpoints.
+
+- Category: Front-end design, motion and review Skills; Core candidate.
+- Scope boundary: This repo now holds only that skill; high-end-visual-design, minimalist-ui and the imagegen family moved to the author's other repositories under the same install names. Scripts need Node 22+ and a local Chrome, Edge or Chromium, with optional ffmpeg for WebP output and the phone crop; nothing is installed and no API keys are needed, bundled Wikimedia Commons photos work offline while fetching more photos or icons uses the network. The figma.com / x.ai bar is the author's own goal, not a third-party benchmark, and the README carries sponsors plus promotion for the author's TasteCode desktop app and a no-official-token notice.
+- Maintenance: Commits within the last 90 days; 7 commits in 30 days, 165 commits in 90 days.
+- License: [MIT](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/LICENSE); Open license verified. Repo root LICENSE is MIT (Copyright 2026 Leonxlnx); bundled and fetched Wikimedia Commons photographs keep their own licences and attribution requirements, and the moved skill repos and the TasteCode app are licensed separately.
+- Feature verified: 2026-12-03; [Source 1](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L74) · [Source 2](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L99) · [Source 3](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L144) · [Source 4](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L167).
 
 ## [Hallmark](https://github.com/Nutlope/hallmark)
 
@@ -149,7 +149,7 @@ Sixteen interface-engineering skills: better-interface, better-ui, better-motion
 
 - Category: Front-end design, motion and review Skills; Core candidate.
 - Scope boundary: The same author's single-skill repo make-interfaces-feel-better is catalogued separately; the topics overlap but the install names differ. afk keeps working while you are away, finding improvements and building them on a branch, and upskill studies the project and your past agent sessions to propose skills, hooks and automations, so confirm the change scope and data boundaries before enabling them. The skills supply rules and process; results still need verification in real browsers, with keyboards and assistive technology.
-- Maintenance: Commits within the last 90 days; 42 commits in 30 days, 89 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 43 commits in 30 days, 92 commits in 90 days.
 - License: [MIT](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/LICENSE); Open license verified. Repo root LICENSE is MIT; external resources, fonts and sample media referenced by the skills, and the author's other skill repositories, are licensed separately.
 - Feature verified: 2026-12-03; [Source 1](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L7) · [Source 2](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L19) · [Source 3](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L30) · [Source 4](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L33).
 
@@ -159,7 +159,7 @@ Ports OpenDesign's design Skills, brand design system and examples for use insid
 
 - Category: Front-end design, motion and review Skills; Core candidate.
 - Scope boundary: Not the OpenDesign desktop app; examples, brand resources and generated results must be checked under their own use conditions.
-- Maintenance: Commits within the last 90 days; 134 commits in 30 days, 478 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 124 commits in 30 days, 478 commits in 90 days.
 - License: [MIT](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/README.md#L7).
 
@@ -169,7 +169,7 @@ UI and motion Skills for designers and engineers, covering motion choices, revie
 
 - Category: Front-end design, motion and review Skills; Core candidate.
 - Scope boundary: Rules come from the author's design-engineering practice; apply them together with user testing, reduced-motion preferences and real-device behavior.
-- Maintenance: Commits within the last 90 days; 13 commits in 30 days, 23 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 12 commits in 30 days, 23 commits in 90 days.
 - License: [MIT](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md#L11) · [Source 2](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md#L45).
 
@@ -179,7 +179,7 @@ A logo-design skill running from brief to deliverable SVG and brand guidelines, 
 
 - Category: Front-end design, motion and review Skills; Core candidate.
 - Scope boundary: The reference library exists to study construction, typology and look-alikes and must never be copied, traced or imitated; run your own trademark clearance, the README brands are fictional; the 16 px, one-color, reversed, mirror and competitor-shelf tests come from the bundled scripts and no unified quality benchmark was run.
-- Maintenance: Commits within the last 90 days; 1 commits in 30 days, 32 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 2 commits in 30 days, 33 commits in 90 days.
 - License: [MIT (code and skills) + third-party trademarked logo library excluded](https://github.com/kaankiziltug/logo-design-skill/blob/e9eaddc07895575253d6663320354a708f53e955/TRADEMARKS.md); Composite/conditional license. TRADEMARKS.md states the 1,432 logos under assets/library/svg are trademarks of their respective owners, outside the MIT grant and included for study only, with takedown on request.
 - Feature verified: 2026-11-26; [Source 1](https://github.com/kaankiziltug/logo-design-skill/blob/e9eaddc07895575253d6663320354a708f53e955/README.md#L7) · [Source 2](https://github.com/kaankiziltug/logo-design-skill/blob/e9eaddc07895575253d6663320354a708f53e955/README.md#L16) · [Source 3](https://github.com/kaankiziltug/logo-design-skill/blob/e9eaddc07895575253d6663320354a708f53e955/TRADEMARKS.md#L10).
 
@@ -279,7 +279,7 @@ Builds a starting design system for a product (look, palette, type scale, spacin
 
 - Category: Design systems and DESIGN.md; Core candidate.
 - Scope boundary: The author's stated goal is repeatable application of expert judgment, not a claim of expert-level output today, and a score does not replace human design acceptance; the +5.3 points come from 120 self-made rendered benchmark cells (Codex and Claude Code measured separately; raw rules alone were inconsistent), not a third-party benchmark; installation runs through npx skills add and needs Node.js/npm; the core skill ships no runtime dependencies while THIRD_PARTY.md lists the build and verification components with versions and licenses.
-- Maintenance: Commits within the last 90 days; 42 commits in 30 days, 99 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 42 commits in 30 days, 98 commits in 90 days.
 - License: [MIT](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/LICENSE); Open license verified. Repo root LICENSE is MIT; THIRD_PARTY.md itemizes the build and verification components (Playwright and TypeScript are Apache-2.0, lucide-react is ISC, the rest MIT), so keep each notice when redistributing.
 - Feature verified: 2026-11-26; [Source 1](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L7) · [Source 2](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L22) · [Source 3](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L88) · [Source 4](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L216).
 
@@ -289,7 +289,7 @@ Visual-identity specification that puts machine-readable design tokens and agent
 
 - Category: Design systems and DESIGN.md; Core candidate.
 - Scope boundary: It is a portable specification and tooling, not a design agent; host support for the specification may differ.
-- Maintenance: Commits within the last 90 days; 4 commits in 30 days, 9 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 5 commits in 30 days, 10 commits in 90 days.
 - License: [Apache-2.0](https://github.com/google-labs-code/design.md/blob/db977b3c1d1f309269f43d5d17ae828d54bd6ae3/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/google-labs-code/design.md/blob/db977b3c1d1f309269f43d5d17ae828d54bd6ae3/README.md#L3).
 
@@ -319,7 +319,7 @@ Official Figma integration guide describing how agents obtain design context and
 
 - Category: Design-to-code and MCP bridges; Adjacent infrastructure.
 - Scope boundary: The repository is documentation, not a self-hostable service; read, write, seat and rate-limit rules differ.
-- Maintenance: Commits within the last 90 days; 10 commits in 30 days, 31 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 10 commits in 30 days, 30 commits in 90 days.
 - License: [Unverified](https://github.com/figma/mcp-server-guide/blob/490a73c7537123cb1f0bcaced658585f0ee32fd9/README.md); License unverified. No license confirmed in the repository root; included as a public reference, not as granted reuse permission.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/figma/mcp-server-guide/blob/490a73c7537123cb1f0bcaced658585f0ee32fd9/README.md#L3).
 
@@ -359,7 +359,7 @@ Turns an idea, a question or a codebase into interactive HTML visuals: 10 diagra
 
 - Category: Diagrams and visual expression; Core candidate.
 - Scope boundary: The HTML opens offline and viewers need no Archify install, but external sites and map links still need network access. The skill may GET a fixed manifest for an optional update reminder (roughly every 24 hours after a successful check, exposing only ordinary HTTP metadata, never downloading or installing updates). The README carries API-reseller sponsors such as PackyCode and Infistar. Licensing is now Apache-2.0 while historical MIT grants stay in force (NOTICE, LICENSE-MIT) and the DeepSeek Harness adapter remains MIT; the software licence grants no rights to Archify trademarks and does not change ownership of your authored content.
-- Maintenance: Commits within the last 90 days; 1110 commits in 30 days, 3044 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 1114 commits in 30 days, 3038 commits in 90 days.
 - License: [Apache-2.0 + historical MIT grants, DeepSeek Harness adapter MIT](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/NOTICE); Composite/conditional license. The current LICENSE is Apache-2.0; NOTICE keeps the MIT terms for contributions received before commit 82c7e0f089a02a4d514714adf37dc2061682da5f and for already published releases (LICENSE-MIT), the separately versioned DeepSeek Harness adapter stays MIT and third-party components keep their own licences, so redistribution must retain NOTICE and the matching licence texts.
 - Feature verified: 2026-12-03; [Source 1](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L13) · [Source 2](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L15) · [Source 3](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L212) · [Source 4](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L296) · [Source 5](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L567).
 
@@ -369,7 +369,7 @@ Outputs architecture, flow and data diagrams as self-contained HTML/SVG with bra
 
 - Category: Diagrams and visual expression; Core candidate.
 - Scope boundary: It is an Agent Skill; copyright of imported files, third-party dependencies and accessibility need separate checks.
-- Maintenance: Commits within the last 90 days; 104 commits in 30 days, 379 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 128 commits in 30 days, 401 commits in 90 days.
 - License: [MIT](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/LICENSE); Open license verified. Its own code is MIT; bundled dependencies are listed in THIRD_PARTY_LICENSES.md.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L10) · [Source 2](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L51).
 
@@ -379,7 +379,7 @@ Provides a readable, writable Excalidraw canvas that modifies and saves diagrams
 
 - Category: Diagrams and visual expression; Core candidate.
 - Scope boundary: Requires a matching canvas or service environment; multiplayer collaboration and export fidelity need deployment testing.
-- Maintenance: Commits within the last 90 days; 3 commits in 30 days, 33 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 3 commits in 30 days, 32 commits in 90 days.
 - License: [MIT](https://github.com/yctimlin/mcp_excalidraw/blob/81720ac819d2325177cd6137c6ad41d52d0f5374/LICENSE); Open license verified. Repository license file verified; third-party assets, fonts, data and hosted services are not automatically covered by the code license.
 - Feature verified: 2026-11-18; [Source 1](https://github.com/yctimlin/mcp_excalidraw/blob/81720ac819d2325177cd6137c6ad41d52d0f5374/README.md#L8).
 
@@ -389,7 +389,7 @@ A Claude Code skill that turns a feature description into real SVG abstract prod
 
 - Category: Diagrams and visual expression; Core candidate.
 - Scope boundary: Aimed at monochrome abstract illustration rather than photography or rich artwork; one rule set yields twelve layouts and both themes come from twelve CSS variables; the samples use the author's own feature set, so consistency against your own brand rules still needs verifying.
-- Maintenance: Commits within the last 90 days; 0 commits in 30 days, 33 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 0 commits in 30 days, 25 commits in 90 days.
 - License: [MIT](https://github.com/Devesh-Shirsath/spotkit/blob/f9b6a611e14c68a88fae44b4c67777a25b9c1d2c/LICENSE); Open license verified. Repo root LICENSE is MIT with no stated third-party carve-out; re-check the example SVGs and the icons the scripts produce before redistributing.
 - Feature verified: 2026-11-26; [Source 1](https://github.com/Devesh-Shirsath/spotkit/blob/f9b6a611e14c68a88fae44b4c67777a25b9c1d2c/README.md#L4) · [Source 2](https://github.com/Devesh-Shirsath/spotkit/blob/f9b6a611e14c68a88fae44b4c67777a25b9c1d2c/README.md#L18) · [Source 3](https://github.com/Devesh-Shirsath/spotkit/blob/f9b6a611e14c68a88fae44b4c67777a25b9c1d2c/README.md#L117).
 
