@@ -9,7 +9,7 @@ Génère des prototypes respectant le design system via un coding agent local ou
 
 - Catégorie : Agents de design et ateliers de prototypage ; Candidat principal.
 - Périmètre d'application : Considérez séparément le flux local, le Cloud hébergé et l'offre Go ; les conditions des modèles, gabarits et ressources de marque comptent à part.
-- État de maintenance : Commits sur les 90 derniers jours ; 44 commits sur 30 jours, 310 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 43 commits sur 30 jours, 296 commits sur 90 jours.
 - Licence : [Apache-2.0](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L30) · [Source2](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L105).
 
@@ -29,7 +29,7 @@ Génère et fait itérer des prototypes interactifs via GitHub Copilot en réuti
 
 - Catégorie : Agents de design et ateliers de prototypage ; Candidat principal.
 - Périmètre d'application : Le flux local dépend de l'application GitHub Copilot, de Git et de Node.js, avec macOS/Linux listés officiellement ; le Replica Hub optionnel est hébergé par l'équipe.
-- État de maintenance : Commits sur les 90 derniers jours ; 88 commits sur 30 jours, 176 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 292 commits sur 30 jours, 396 commits sur 90 jours.
 - Licence : [MIT](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/LICENSE) ; Licence ouverte vérifiée. MIT couvre le code propre au projet ; le NOTICE.md racine liste la licence SIL OFL 1.1 de polices comme Mona Sans.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L7) · [Source2](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L53) · [Source3](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/NOTICE.md#L3).
 
@@ -39,7 +39,7 @@ Agent de design de marque pour les équipes : reçoit ressources et exigences de
 
 - Catégorie : Agents de design et ateliers de prototypage ; Candidat principal.
 - Périmètre d'application : La voie de déploiement Slack officielle dépend de Managed Deep Agents ; un code open source n'équivaut pas à un hébergement gratuit.
-- État de maintenance : Commits sur les 90 derniers jours ; 31 commits sur 30 jours, 85 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 32 commits sur 30 jours, 86 commits sur 90 jours.
 - Licence : [Apache-2.0](https://github.com/langchain-ai/design-agent/blob/8134d7ccdc3f91a0192d45499dc368e9f89d7910/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/langchain-ai/design-agent/blob/8134d7ccdc3f91a0192d45499dc368e9f89d7910/README.md#L26).
 
@@ -59,7 +59,7 @@ Plateforme de design collaborative auto-hébergeable offrant jetons de design, c
 
 - Catégorie : Canvas éditables et conception vectorielle ; Candidat principal.
 - Périmètre d'application : L'éditeur s'utilise seul ; MCP est une capacité d'intégration, pas un modèle génératif intégré.
-- État de maintenance : Commits sur les 90 derniers jours ; 636 commits sur 30 jours, 1668 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 659 commits sur 30 jours, 1687 commits sur 90 jours.
 - Licence : [MPL-2.0](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/README.md#L47).
 
@@ -69,19 +69,9 @@ Plateforme de design collaborative auto-hébergeable offrant jetons de design, c
 
 - Catégorie : Canvas éditables et conception vectorielle ; Candidat principal.
 - Périmètre d'application : Encore en développement ; la fidélité des nœuds, des polices et des allers-retours fichiers doit être vérifiée sur des fichiers réels ; ce n'est pas le dépôt homonyme de ZSeven-W.
-- État de maintenance : Commits sur les 90 derniers jours ; 732 commits sur 30 jours, 1735 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 730 commits sur 30 jours, 1761 commits sur 90 jours.
 - Licence : [MIT](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/README.md#L9).
-
-## [Onlook](https://github.com/onlook-dev/onlook)
-
-Éditeur visuel local-first pour le code, où des agents existants comme Claude Code ou Codex travaillent directement dans le projet.
-
-- Catégorie : Canvas éditables et conception vectorielle ; Candidat principal.
-- Périmètre d'application : N'embarque pas de modèle propre ; la licence du code ne couvre pas certaines ressources de marque, polices et actifs tiers présents dans le dépôt.
-- État de maintenance : Commits sur les 90 derniers jours ; 123 commits sur 30 jours, 123 commits sur 90 jours.
-- Licence : [Apache-2.0](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/LICENSE) ; Licence ouverte vérifiée. Apache-2.0 couvre le code source, mais le README et NOTICE précisent que certaines polices, logos et images ne relèvent pas de cette licence.
-- Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L45) · [Source2](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L148).
 
 ## [OpenPencil (ZSeven-W)](https://github.com/ZSeven-W/openpencil)
 
@@ -89,9 +79,19 @@ Convertit le langage naturel en interfaces éditables sur le canvas, avec concep
 
 - Catégorie : Canvas éditables et conception vectorielle ; Candidat principal.
 - Périmètre d'application : La connexion des modèles et l'export vers les frameworks sont à vérifier point par point ; dépôt indépendant dont les métriques ne sont pas fusionnées avec celles de open-pencil.
-- État de maintenance : Commits sur les 90 derniers jours ; 147 commits sur 30 jours, 764 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 192 commits sur 30 jours, 822 commits sur 90 jours.
 - Licence : [MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44).
+
+## [Onlook](https://github.com/onlook-dev/onlook)
+
+Éditeur visuel local-first pour le code, où des agents existants comme Claude Code ou Codex travaillent directement dans le projet.
+
+- Catégorie : Canvas éditables et conception vectorielle ; Candidat principal.
+- Périmètre d'application : N'embarque pas de modèle propre ; la licence du code ne couvre pas certaines ressources de marque, polices et actifs tiers présents dans le dépôt.
+- État de maintenance : Commits sur les 90 derniers jours ; 133 commits sur 30 jours, 133 commits sur 90 jours.
+- Licence : [Apache-2.0](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/LICENSE) ; Licence ouverte vérifiée. Apache-2.0 couvre le code source, mais le README et NOTICE précisent que certaines polices, logos et images ne relèvent pas de cette licence.
+- Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L45) · [Source2](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L148).
 
 ## [Velloo](https://github.com/velloo-design/velloo)
 
@@ -99,7 +99,7 @@ Permet aux coding agents d'explorer plusieurs directions sur un canvas local en 
 
 - Catégorie : Canvas éditables et conception vectorielle ; Candidat principal.
 - Périmètre d'application : Viser surtout l'itération de design d'applications existantes ; le support multi-framework et l'effet réel de la réécriture n'ont pas été testés.
-- État de maintenance : Commits sur les 90 derniers jours ; 43 commits sur 30 jours, 185 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 42 commits sur 30 jours, 170 commits sur 90 jours.
 - Licence : [Apache-2.0](https://github.com/velloo-design/velloo/blob/8c1f140049bcc1db4e1d6d5c578eddcd2ef74e4a/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/velloo-design/velloo/blob/8c1f140049bcc1db4e1d6d5c578eddcd2ef74e4a/README.md#L12).
 
@@ -109,7 +109,7 @@ Commandes de vocabulaire de design, de polissage, de critique et de revue pour c
 
 - Catégorie : Skills de design front-end, motion et revue ; Candidat principal.
 - Périmètre d'application : Les consignes et vérifications du Skill ne remplacent pas une revue de design humaine ni une certification d'accessibilité.
-- État de maintenance : Commits sur les 90 derniers jours ; 2004 commits sur 30 jours, 2938 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 2229 commits sur 30 jours, 3200 commits sur 90 jours.
 - Licence : [Apache-2.0](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/README.md#L3).
 
@@ -119,7 +119,7 @@ Agent Skill proposant style, palette, typographie et conseils de design system p
 
 - Catégorie : Skills de design front-end, motion et revue ; Candidat principal.
 - Périmètre d'application : Les règles et les résultats générés constituent un point de départ ; l'accessibilité et l'implémentation finale restent à tester.
-- État de maintenance : Commits sur les 90 derniers jours ; 62 commits sur 30 jours, 105 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 65 commits sur 30 jours, 104 commits sur 90 jours.
 - Licence : [MIT](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/README.md#L30).
 
@@ -139,7 +139,7 @@ Skill de design anti-AI-slop signé Together AI : il distribue trois des cinquan
 
 - Catégorie : Skills de design front-end, motion et revue ; Candidat principal.
 - Périmètre d'application : Node 18 ou plus est requis, et les vérifications navigateur (sloplint --render, captures) demandent un navigateur local. Les 755 photographies sont une liste de liens Wikimedia Commons, pas des fichiers image dans le dépôt, et chacune garde sa licence et son crédit. /hallmark redesign réécrit le système et la mise en page (dites keep the layout pour un restylage ou polish pour les seuls détails) tandis que /hallmark audit ne fait que rapporter. Le nombre de thèmes et l'affirmation « ne fait pas IA » sont ceux de l'auteur, sans évaluation tierce.
-- État de maintenance : Commits sur les 90 derniers jours ; 6 commits sur 30 jours, 146 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 5 commits sur 30 jours, 146 commits sur 90 jours.
 - Licence : [MIT](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT ; photos.json ne liste que des liens vers des photographies hébergées sur Wikimedia Commons et ne contient aucun fichier image, chaque photo gardant donc sa licence et son attribution.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L3) · [Source2](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L15) · [Source3](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L23) · [Source4](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L91) · [Source5](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md#L114).
 
@@ -149,7 +149,7 @@ Seize skills d'ingénierie d'interface : better-interface, better-ui, better-mot
 
 - Catégorie : Skills de design front-end, motion et revue ; Candidat principal.
 - Périmètre d'application : Le dépôt mono-skill du même auteur, make-interfaces-feel-better, est catalogué séparément ; les sujets se recoupent mais les noms d'installation diffèrent. afk continue de travailler pendant votre absence, cherchant des améliorations et les construisant sur une branche, et upskill étudie le projet et vos sessions d'agent passées pour proposer skills, hooks et automatisations : confirmez le périmètre des changements et les limites de données avant de les activer. Les skills fournissent règles et processus ; les résultats restent à vérifier dans de vrais navigateurs, au clavier et avec les technologies d'assistance.
-- État de maintenance : Commits sur les 90 derniers jours ; 43 commits sur 30 jours, 92 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 52 commits sur 30 jours, 104 commits sur 90 jours.
 - Licence : [MIT](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT ; les ressources externes, polices et médias d'exemple cités par les skills, ainsi que les autres dépôts de skills de l'auteur, ont leurs propres licences.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L7) · [Source2](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L19) · [Source3](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L30) · [Source4](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L33).
 
@@ -159,7 +159,7 @@ Porte les Skills de design d'OpenDesign, ses design systems de marque et ses exe
 
 - Catégorie : Skills de design front-end, motion et revue ; Candidat principal.
 - Périmètre d'application : Ce n'est pas l'application de bureau OpenDesign ; les exemples, les ressources de marque et les résultats générés sont à vérifier selon leurs conditions d'usage propres.
-- État de maintenance : Commits sur les 90 derniers jours ; 124 commits sur 30 jours, 478 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 113 commits sur 30 jours, 478 commits sur 90 jours.
 - Licence : [MIT](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/README.md#L7).
 
@@ -169,7 +169,7 @@ Skills d'UI et de motion pour designers et ingénieurs : choix du motion, revue 
 
 - Catégorie : Skills de design front-end, motion et revue ; Candidat principal.
 - Périmètre d'application : Les règles viennent de la pratique design-engineering de l'auteur ; croisez-les avec des tests utilisateurs, la préférence de réduction des animations et le comportement sur de vrais appareils.
-- État de maintenance : Commits sur les 90 derniers jours ; 12 commits sur 30 jours, 23 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 12 commits sur 30 jours, 25 commits sur 90 jours.
 - Licence : [MIT](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md#L11) · [Source2](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md#L45).
 
@@ -273,16 +273,6 @@ Rassemble des références DESIGN.md réutilisables pour donner aux agents le st
 - Licence : [MIT](https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/README.md#L30).
 
-## [StyleSeed](https://github.com/bitjaru/styleseed)
-
-Construit un système de design de départ pour le produit (allure, palette, échelle typographique, espacement, rayon, motion), verrouille les décisions dans STYLESEED.md et des tokens CSS, puis fait tenir ces règles à un coding agent sur chaque écran grâce à 74 règles craft et à un garde-fou noté de 0 à 100.
-
-- Catégorie : Systèmes de design et DESIGN.md ; Candidat principal.
-- Périmètre d'application : L'objectif annoncé de l'auteur est l'application répétable d'un jugement d'expert, pas la revendication d'un rendu déjà au niveau expert, et le score ne remplace pas l'acceptation humaine du design ; les +5,3 points proviennent de 120 cellules de benchmark rendues par le projet lui-même (Codex et Claude Code mesurés séparément ; les règles seules étaient irrégulières), pas d'un benchmark tiers ; l'installation passe par npx skills add et demande Node.js/npm ; le skill central n'embarque aucune dépendance d'exécution, tandis que THIRD_PARTY.md liste les composants de build et de vérification avec versions et licences.
-- État de maintenance : Commits sur les 90 derniers jours ; 42 commits sur 30 jours, 98 commits sur 90 jours.
-- Licence : [MIT](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT ; THIRD_PARTY.md détaille les composants de build et de vérification (Playwright et TypeScript en Apache-2.0, lucide-react en ISC, le reste en MIT), il faut donc conserver chaque mention lors de la redistribution.
-- Vérification fonctionnelle : 2026-11-26 ; [Source1](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L7) · [Source2](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L22) · [Source3](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L88) · [Source4](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L216).
-
 ## [Google DESIGN.md](https://github.com/google-labs-code/design.md)
 
 Spécification d'identité visuelle réunissant dans un même fichier les jetons de design lisibles par machine et les principes de design lisibles par les agents.
@@ -292,6 +282,16 @@ Spécification d'identité visuelle réunissant dans un même fichier les jetons
 - État de maintenance : Commits sur les 90 derniers jours ; 5 commits sur 30 jours, 10 commits sur 90 jours.
 - Licence : [Apache-2.0](https://github.com/google-labs-code/design.md/blob/db977b3c1d1f309269f43d5d17ae828d54bd6ae3/LICENSE) ; Licence ouverte vérifiée. Fichier de licence du dépôt vérifié ; les ressources, polices et données tierces ainsi que les services hébergés ne sont pas automatiquement concédés par la licence du code.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/google-labs-code/design.md/blob/db977b3c1d1f309269f43d5d17ae828d54bd6ae3/README.md#L3).
+
+## [StyleSeed](https://github.com/bitjaru/styleseed)
+
+Construit un système de design de départ pour le produit (allure, palette, échelle typographique, espacement, rayon, motion), verrouille les décisions dans STYLESEED.md et des tokens CSS, puis fait tenir ces règles à un coding agent sur chaque écran grâce à 74 règles craft et à un garde-fou noté de 0 à 100.
+
+- Catégorie : Systèmes de design et DESIGN.md ; Candidat principal.
+- Périmètre d'application : L'objectif annoncé de l'auteur est l'application répétable d'un jugement d'expert, pas la revendication d'un rendu déjà au niveau expert, et le score ne remplace pas l'acceptation humaine du design ; les +5,3 points proviennent de 120 cellules de benchmark rendues par le projet lui-même (Codex et Claude Code mesurés séparément ; les règles seules étaient irrégulières), pas d'un benchmark tiers ; l'installation passe par npx skills add et demande Node.js/npm ; le skill central n'embarque aucune dépendance d'exécution, tandis que THIRD_PARTY.md liste les composants de build et de vérification avec versions et licences.
+- État de maintenance : Commits sur les 90 derniers jours ; 42 commits sur 30 jours, 95 commits sur 90 jours.
+- Licence : [MIT](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT ; THIRD_PARTY.md détaille les composants de build et de vérification (Playwright et TypeScript en Apache-2.0, lucide-react en ISC, le reste en MIT), il faut donc conserver chaque mention lors de la redistribution.
+- Vérification fonctionnelle : 2026-11-26 ; [Source1](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L7) · [Source2](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L22) · [Source3](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L88) · [Source4](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L216).
 
 ## [extract-design-system](https://github.com/arvindrk/extract-design-system)
 
@@ -319,7 +319,7 @@ Guide d'intégration officiel de Figma expliquant comment les agents obtiennent 
 
 - Catégorie : Design-vers-code et ponts MCP ; Infrastructure adjacente.
 - Périmètre d'application : Le dépôt est de la documentation, pas un service auto-hébergeable ; lecture, écriture, sièges et limites de débit diffèrent.
-- État de maintenance : Commits sur les 90 derniers jours ; 10 commits sur 30 jours, 30 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 11 commits sur 30 jours, 30 commits sur 90 jours.
 - Licence : [Non confirmée](https://github.com/figma/mcp-server-guide/blob/490a73c7537123cb1f0bcaced658585f0ee32fd9/README.md) ; Licence à vérifier. Licence non confirmée à la racine du dépôt ; inclus comme référence publique, sans que cela accorde un droit de réutilisation.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/figma/mcp-server-guide/blob/490a73c7537123cb1f0bcaced658585f0ee32fd9/README.md#L3).
 
@@ -359,7 +359,7 @@ Transforme une idée, une question ou une base de code en visuels HTML interacti
 
 - Catégorie : Diagrammes et expression visuelle ; Candidat principal.
 - Périmètre d'application : Le HTML s'ouvre hors ligne et le destinataire n'a pas besoin d'installer Archify, mais les liens vers des sites externes et des cartes demandent du réseau. Le skill peut faire un GET sur un manifeste fixe pour un rappel de mise à jour optionnel (environ toutes les 24 heures après un contrôle réussi, en n'exposant que des métadonnées HTTP ordinaires, sans rien télécharger ni installer). Le README porte des sponsors revendeurs d'API comme PackyCode et Infistar. La licence est désormais Apache-2.0 tandis que les concessions MIT historiques restent en vigueur (NOTICE, LICENSE-MIT) et l'adaptateur DeepSeek Harness reste MIT ; la licence ne donne aucun droit sur les marques Archify et ne change pas la propriété de vos contenus.
-- État de maintenance : Commits sur les 90 derniers jours ; 1114 commits sur 30 jours, 3038 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 1111 commits sur 30 jours, 3037 commits sur 90 jours.
 - Licence : [Apache-2.0 + concessions MIT historiques, adaptateur DeepSeek Harness MIT](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/NOTICE) ; Licence composite/conditionnelle. La LICENSE actuelle est Apache-2.0 ; NOTICE conserve les conditions MIT pour les contributions reçues avant le commit 82c7e0f089a02a4d514714adf37dc2061682da5f et pour les versions déjà publiées (LICENSE-MIT), l'adaptateur DeepSeek Harness versionné à part reste MIT et les composants tiers gardent leurs licences, la redistribution devant conserver NOTICE et les textes correspondants.
 - Vérification fonctionnelle : 2026-12-03 ; [Source1](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L13) · [Source2](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L15) · [Source3](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L212) · [Source4](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L296) · [Source5](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L567).
 
@@ -369,7 +369,7 @@ Produit des diagrammes d'architecture, de flux ou de données en HTML/SVG autono
 
 - Catégorie : Diagrammes et expression visuelle ; Candidat principal.
 - Périmètre d'application : C'est un Agent Skill ; les droits sur les fichiers importés, les dépendances tierces et l'accessibilité sont à vérifier séparément.
-- État de maintenance : Commits sur les 90 derniers jours ; 128 commits sur 30 jours, 401 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 126 commits sur 30 jours, 403 commits sur 90 jours.
 - Licence : [MIT](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/LICENSE) ; Licence ouverte vérifiée. MIT pour le code propre au projet ; voir THIRD_PARTY_LICENSES.md pour les dépendances incluses.
 - Vérification fonctionnelle : 2026-11-18 ; [Source1](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L10) · [Source2](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L51).
 
@@ -389,7 +389,7 @@ Skill Claude Code qui transforme une description de fonctionnalité en illustrat
 
 - Catégorie : Diagrammes et expression visuelle ; Candidat principal.
 - Périmètre d'application : Ciblé sur l'illustration abstraite monochrome, pas la photo ni l'illustration détaillée ; un même jeu de règles produit douze gabarits et les deux thèmes découlent de douze variables CSS ; les exemples reprennent le catalogue de fonctions de l'auteur, la cohérence avec vos propres règles de marque reste à vérifier.
-- État de maintenance : Commits sur les 90 derniers jours ; 0 commits sur 30 jours, 25 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 0 commits sur 30 jours, 5 commits sur 90 jours.
 - Licence : [MIT](https://github.com/Devesh-Shirsath/spotkit/blob/f9b6a611e14c68a88fae44b4c67777a25b9c1d2c/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT sans exception déclarée pour des médias tiers ; revérifiez les SVG d'exemple et les icônes produites par les scripts avant toute redistribution.
 - Vérification fonctionnelle : 2026-11-26 ; [Source1](https://github.com/Devesh-Shirsath/spotkit/blob/f9b6a611e14c68a88fae44b4c67777a25b9c1d2c/README.md#L4) · [Source2](https://github.com/Devesh-Shirsath/spotkit/blob/f9b6a611e14c68a88fae44b4c67777a25b9c1d2c/README.md#L18) · [Source3](https://github.com/Devesh-Shirsath/spotkit/blob/f9b6a611e14c68a88fae44b4c67777a25b9c1d2c/README.md#L117).
 
@@ -399,7 +399,7 @@ Collection de skills GPT Image incluant un concepteur d'affiches de cinéma à 3
 
 - Catégorie : Design graphique et images ; Candidat principal.
 - Périmètre d'application : La sortie est des affiches, couvertures et visuels pour les réseaux en pixels, pas des interfaces ni du vectoriel ; l'image réelle dépend des outils de génération ou d'édition fournis par l'environnement, le dépôt n'embarquant aucun appel d'API lui-même ; l'animation GIF, le texte dans l'image et les fonds transparents dépendent des médias sources et des outils disponibles ; SKILL.md interdit d'inventer dates de sortie, lauriers, notes, marques du studio ou soutiens ; les 36 compositions et les aperçus chinois et anglais sont la vitrine de l'auteur, sans évaluation tierce.
-- État de maintenance : Commits sur les 90 derniers jours ; 48 commits sur 30 jours, 53 commits sur 90 jours.
+- État de maintenance : Commits sur les 90 derniers jours ; 43 commits sur 30 jours, 53 commits sur 90 jours.
 - Licence : [MIT](https://github.com/VaneAi888/vane-gpt-image-skills/blob/39256f5df550354ab2248bd5ee7a76506dab9c85/LICENSE) ; Licence ouverte vérifiée. La LICENSE racine est MIT ; les aperçus d'affiches sont des échantillons générés par l'auteur, tandis que réutiliser de vrais titres, marques ou médias tiers demande une autorisation séparée.
 - Vérification fonctionnelle : 2026-11-26 ; [Source1](https://github.com/VaneAi888/vane-gpt-image-skills/blob/39256f5df550354ab2248bd5ee7a76506dab9c85/README.md#L3) · [Source2](https://github.com/VaneAi888/vane-gpt-image-skills/blob/39256f5df550354ab2248bd5ee7a76506dab9c85/README.md#L34) · [Source3](https://github.com/VaneAi888/vane-gpt-image-skills/blob/39256f5df550354ab2248bd5ee7a76506dab9c85/docs/vane-cinematic-poster.md#L62) · [Source4](https://github.com/VaneAi888/vane-gpt-image-skills/blob/39256f5df550354ab2248bd5ee7a76506dab9c85/skills/vane-cinematic-poster/SKILL.md#L20).
 
