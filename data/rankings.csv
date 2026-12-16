@@ -1,48 +1,48 @@
 repo,name,category,scope,baseline,license,license_status,stars,commits_30d,commits_90d,last_commit_at,maintenance_tier,score,as_of
-pbakaus/impeccable,Impeccable,skills,core,False,Apache-2.0,verified,126917,2153,3685,2026-12-15T22:07:40Z,0,100.0,2026-12-15T22:08:18+00:00
-tt-a1i/archify,Archify,diagrams,core,False,Apache-2.0 + 历史 MIT 授权、DeepSeek Harness 适配器 MIT,custom,110904,962,2840,2026-12-15T17:48:19Z,0,99.95,2026-12-15T22:08:18+00:00
-cathrynlavery/diagram-design,Diagram Design,diagrams,core,True,MIT,verified,82308,190,486,2026-12-14T10:47:12Z,0,98.76,2026-12-15T22:08:18+00:00
-penpot/penpot,Penpot,canvas,core,False,MPL-2.0,verified,63509,653,1648,2026-12-15T18:15:56Z,0,98.38,2026-12-15T22:08:18+00:00
-nexu-io/open-design,OpenDesign,studios,core,True,Apache-2.0,verified,112349,34,253,2026-12-13T07:42:46Z,0,95.46,2026-12-15T22:08:18+00:00
-open-pencil/open-pencil,OpenPencil（open-pencil）,canvas,core,False,MIT,verified,10744,680,1705,2026-12-15T15:40:05Z,0,92.17,2026-12-15T22:08:18+00:00
-nextlevelbuilder/ui-ux-pro-max-skill,UI UX Pro Max,skills,core,False,MIT,verified,164118,69,110,2026-12-15T19:05:38Z,0,91.48,2026-12-15T22:08:18+00:00
-onlook-dev/onlook,Onlook,canvas,core,False,Apache-2.0,verified,28332,192,192,2026-12-15T19:24:13Z,0,90.22,2026-12-15T22:08:18+00:00
-ZSeven-W/openpencil,OpenPencil（ZSeven-W）,canvas,core,False,MIT,verified,7617,171,816,2026-12-12T08:24:30Z,0,90.08,2026-12-15T22:08:18+00:00
-Leonxlnx/taste-skill,Taste Skill,skills,core,False,MIT,verified,129644,7,162,2026-11-26T23:58:09Z,0,88.94,2026-12-15T22:08:18+00:00
-feimacode/open-design-agent-kit,Open Design Agent Kit,skills,core,False,MIT,verified,1263,314,704,2026-12-14T12:14:06Z,0,84.42,2026-12-15T22:08:18+00:00
-Nutlope/hallmark,Hallmark,skills,core,False,MIT,verified,70580,0,146,2026-11-11T11:56:04Z,0,83.94,2026-12-15T22:08:18+00:00
-jakubkrehel/skills,Jakub Krehel Skills,skills,core,False,MIT,verified,14188,40,107,2026-12-12T16:30:22Z,0,83.69,2026-12-15T22:08:18+00:00
-google-labs-code/stitch-skills,Stitch Design Skills,design_systems,adjacent,False,Apache-2.0,verified,18192,77,77,2026-12-15T19:23:35Z,0,83.58,2026-12-15T22:08:18+00:00
-OpenCoworkAI/open-codesign,Open CoDesign,studios,core,False,MIT,verified,8350,22,158,2026-12-08T04:40:53Z,0,82.86,2026-12-15T22:08:18+00:00
-emilkowalski/skills,Emil Kowalski Skills,skills,core,True,MIT,verified,65644,14,31,2026-12-13T12:40:03Z,0,82.39,2026-12-15T22:08:18+00:00
-github/replica,GitHub Replica,studios,core,True,MIT,verified,604,299,444,2026-12-15T15:46:07Z,0,81.51,2026-12-15T22:08:18+00:00
-JCodesMore/ai-website-cloner-template,AI Website Cloner Template,bridges,core,False,MIT,verified,41154,13,26,2026-12-12T10:52:09Z,0,79.53,2026-12-15T22:08:18+00:00
-VoltAgent/awesome-design-md,Awesome DESIGN.md,design_systems,adjacent,False,MIT,verified,140920,5,13,2026-12-11T11:18:58Z,0,78.65,2026-12-15T22:08:18+00:00
-kaankiziltug/logo-design-skill,Logo Design Skill,skills,core,False,MIT（代码与技能）+ 第三方商标 logo 库除外,custom,9382,1,33,2026-12-07T13:44:52Z,0,74.42,2026-12-15T22:08:18+00:00
-google-labs-code/design.md,Google DESIGN.md,design_systems,core,False,Apache-2.0,verified,30021,9,14,2026-12-09T18:21:49Z,0,74.41,2026-12-15T22:08:18+00:00
-langchain-ai/design-agent,LangChain Content Studio,studios,core,False,Apache-2.0,verified,819,40,99,2026-12-14T17:38:07Z,0,73.91,2026-12-15T22:08:18+00:00
-bitjaru/styleseed,StyleSeed,design_systems,core,False,MIT,verified,1104,26,81,2026-12-14T09:12:46Z,0,73.73,2026-12-15T22:08:18+00:00
-vercel-labs/fx0,fx0,studios,core,False,Apache-2.0,verified,451,11,137,2026-12-14T18:51:51Z,0,73.67,2026-12-15T22:08:18+00:00
-figma/mcp-server-guide,Figma MCP 官方指南,bridges,adjacent,False,未确认,unverified,2636,11,33,2026-12-15T15:26:23Z,0,72.15,2026-12-15T22:08:18+00:00
-VaneAi888/vane-gpt-image-skills,Vane GPT Image Skills,graphic,core,False,MIT,verified,2321,11,53,2026-12-03T14:57:58Z,0,71.19,2026-12-15T22:08:18+00:00
-abi/screenshot-to-code,Screenshot to Code,bridges,core,False,MIT,verified,81797,0,6,2026-11-15T15:07:36Z,0,68.11,2026-12-15T22:08:18+00:00
-yctimlin/mcp_excalidraw,Excalidraw MCP Server,diagrams,core,False,MIT,verified,2753,1,31,2026-11-28T16:29:01Z,0,67.67,2026-12-15T22:08:18+00:00
-jakubkrehel/make-interfaces-feel-better,Make Interfaces Feel Better,skills,core,False,MIT,verified,4626,5,5,2026-12-10T00:44:03Z,0,62.83,2026-12-15T22:08:18+00:00
-velloo-design/velloo,Velloo,canvas,core,False,Apache-2.0,verified,11,61,159,2026-12-15T17:02:40Z,0,62.15,2026-12-15T22:08:18+00:00
-NiazMorshed2007/reanimate,reanimate,skills,core,False,MIT,verified,3966,0,20,2026-10-31T12:49:35Z,0,61.03,2026-12-15T22:08:18+00:00
-LottieFiles/motion-design-skill,Motion Design Skill,skills,core,False,MIT,verified,4600,5,5,2026-11-19T09:52:19Z,0,58.01,2026-12-15T22:08:18+00:00
-Akxan/ppt-agent-skill,PPT Agent Skill,presentations,core,False,MIT,verified,263,11,11,2026-11-18T14:22:26Z,0,51.82,2026-12-15T22:08:18+00:00
-samber/cc-skills,cc-skills,skills,core,False,MIT,verified,387,1,4,2026-12-01T07:41:21Z,0,51.03,2026-12-15T22:08:18+00:00
-Moddingflow/better-design,Better Design,skills,core,False,MIT,verified,132,0,9,2026-10-27T11:01:48Z,0,44.38,2026-12-15T22:08:18+00:00
-Devesh-Shirsath/spotkit,Spotkit,diagrams,core,False,MIT,verified,183,0,4,2026-10-08T10:51:42Z,0,38.86,2026-12-15T22:08:18+00:00
-zarazhangrui/frontend-slides,Frontend Slides,presentations,core,False,MIT,verified,34557,0,0,2026-06-23T20:08:18Z,1,39.88,2026-12-15T22:08:18+00:00
-oso95/scroll-world,Scroll World,skills,core,False,MIT,verified,11873,0,0,2026-07-29T04:22:43Z,1,37.89,2026-12-15T22:08:18+00:00
-GLips/Figma-Context-MCP,Framelink Figma MCP,bridges,core,False,MIT,verified,16446,0,0,2026-06-24T16:12:40Z,1,37.34,2026-12-15T22:08:18+00:00
-grab/cursor-talk-to-figma-mcp,Talk to Figma MCP,bridges,core,False,MIT,verified,7167,0,0,2026-07-26T07:14:26Z,1,35.97,2026-12-15T22:08:18+00:00
-arvindrk/extract-design-system,extract-design-system,design_systems,core,False,MIT,verified,398,0,0,2026-06-19T17:12:24Z,1,24.22,2026-12-15T22:08:18+00:00
-WebPAI/DesignBench,DesignBench,research,research,False,未确认,unverified,62,0,0,2026-07-27T09:47:33Z,1,19.58,2026-12-15T22:08:18+00:00
-JustineBijuPaul/frontend-ai-skills,Frontend AI Skills,skills,core,False,MIT,verified,13,0,0,2026-09-04T16:54:19Z,1,17.2,2026-12-15T22:08:18+00:00
-NoviScl/Design2Code,Design2Code,research,research,False,MIT,verified,606,0,0,2024-11-02T00:37:11Z,2,22.27,2026-12-15T22:08:18+00:00
-DAMO-NLP-SG/WebDesignAgent,WebDesignAgent,research,research,False,Apache-2.0,verified,266,0,0,2024-09-20T15:49:46Z,2,19.41,2026-12-15T22:08:18+00:00
-superdesigndev/superdesign,SuperDesign IDE 扩展（旧版）,historical,historical,False,AGPL-3.0 + 商业条款,custom,7689,0,0,2026-06-29T04:55:31Z,3,34.88,2026-12-15T22:08:18+00:00
-penpot/penpot-mcp,Penpot MCP（旧仓库）,historical,historical,False,MPL-2.0,verified,539,0,0,2026-03-19T12:44:53Z,3,23.08,2026-12-15T22:08:18+00:00
+pbakaus/impeccable,Impeccable,skills,core,False,Apache-2.0,verified,127166,2088,3704,2026-12-16T00:45:23Z,0,99.85,2026-12-16T13:44:28+00:00
+tt-a1i/archify,Archify,diagrams,core,False,Apache-2.0 + 历史 MIT 授权、DeepSeek Harness 适配器 MIT,custom,111297,946,2828,2026-12-15T17:48:19Z,0,99.77,2026-12-16T13:44:28+00:00
+cathrynlavery/diagram-design,Diagram Design,diagrams,core,True,MIT,verified,82447,196,492,2026-12-16T00:51:16Z,0,99.09,2026-12-16T13:44:28+00:00
+penpot/penpot,Penpot,canvas,core,False,MPL-2.0,verified,63535,647,1659,2026-12-16T12:55:54Z,0,98.41,2026-12-16T13:44:28+00:00
+nexu-io/open-design,OpenDesign,studios,core,True,Apache-2.0,verified,112423,27,245,2026-12-16T01:09:07Z,0,95.85,2026-12-16T13:44:28+00:00
+open-pencil/open-pencil,OpenPencil（open-pencil）,canvas,core,False,MIT,verified,10762,671,1709,2026-12-16T12:18:33Z,0,92.24,2026-12-16T13:44:28+00:00
+nextlevelbuilder/ui-ux-pro-max-skill,UI UX Pro Max,skills,core,False,MIT,verified,164382,70,113,2026-12-16T10:04:44Z,0,91.62,2026-12-16T13:44:28+00:00
+ZSeven-W/openpencil,OpenPencil（ZSeven-W）,canvas,core,False,MIT,verified,7623,149,821,2026-12-16T12:54:11Z,0,91.05,2026-12-16T13:44:28+00:00
+onlook-dev/onlook,Onlook,canvas,core,False,Apache-2.0,verified,28349,195,195,2026-12-15T22:16:58Z,0,90.16,2026-12-16T13:44:28+00:00
+Leonxlnx/taste-skill,Taste Skill,skills,core,False,MIT,verified,129857,7,162,2026-11-26T23:58:09Z,0,88.79,2026-12-16T13:44:28+00:00
+feimacode/open-design-agent-kit,Open Design Agent Kit,skills,core,False,MIT,verified,1266,359,750,2026-12-16T12:35:37Z,0,84.81,2026-12-16T13:44:28+00:00
+Nutlope/hallmark,Hallmark,skills,core,False,MIT,verified,70736,0,146,2026-11-11T11:56:04Z,0,83.82,2026-12-16T13:44:28+00:00
+jakubkrehel/skills,Jakub Krehel Skills,skills,core,False,MIT,verified,14222,40,107,2026-12-12T16:30:22Z,0,83.53,2026-12-16T13:44:28+00:00
+google-labs-code/stitch-skills,Stitch Design Skills,design_systems,adjacent,False,Apache-2.0,verified,18247,77,77,2026-12-15T19:23:35Z,0,83.41,2026-12-16T13:44:28+00:00
+emilkowalski/skills,Emil Kowalski Skills,skills,core,True,MIT,verified,65911,14,31,2026-12-13T12:40:03Z,0,82.23,2026-12-16T13:44:28+00:00
+OpenCoworkAI/open-codesign,Open CoDesign,studios,core,False,MIT,verified,8351,22,129,2026-12-08T04:40:53Z,0,81.56,2026-12-16T13:44:28+00:00
+github/replica,GitHub Replica,studios,core,True,MIT,verified,609,299,444,2026-12-15T15:46:07Z,0,81.36,2026-12-16T13:44:28+00:00
+JCodesMore/ai-website-cloner-template,AI Website Cloner Template,bridges,core,False,MIT,verified,41186,13,25,2026-12-12T10:52:09Z,0,79.14,2026-12-16T13:44:28+00:00
+VoltAgent/awesome-design-md,Awesome DESIGN.md,design_systems,adjacent,False,MIT,verified,141305,5,13,2026-12-11T11:18:58Z,0,78.48,2026-12-16T13:44:28+00:00
+kaankiziltug/logo-design-skill,Logo Design Skill,skills,core,False,MIT（代码与技能）+ 第三方商标 logo 库除外,custom,9434,1,33,2026-12-07T13:44:52Z,0,74.27,2026-12-16T13:44:28+00:00
+google-labs-code/design.md,Google DESIGN.md,design_systems,core,False,Apache-2.0,verified,30038,9,14,2026-12-09T18:21:49Z,0,74.25,2026-12-16T13:44:28+00:00
+langchain-ai/design-agent,LangChain Content Studio,studios,core,False,Apache-2.0,verified,823,40,99,2026-12-14T17:38:07Z,0,73.75,2026-12-16T13:44:28+00:00
+bitjaru/styleseed,StyleSeed,design_systems,core,False,MIT,verified,1105,25,80,2026-12-14T09:12:46Z,0,73.49,2026-12-16T13:44:28+00:00
+vercel-labs/fx0,fx0,studios,core,False,Apache-2.0,verified,450,11,137,2026-12-14T18:51:51Z,0,73.48,2026-12-16T13:44:28+00:00
+figma/mcp-server-guide,Figma MCP 官方指南,bridges,adjacent,False,未确认,unverified,2637,11,33,2026-12-15T15:26:23Z,0,71.97,2026-12-16T13:44:28+00:00
+VaneAi888/vane-gpt-image-skills,Vane GPT Image Skills,graphic,core,False,MIT,verified,2409,11,53,2026-12-03T14:57:58Z,0,71.16,2026-12-16T13:44:28+00:00
+abi/screenshot-to-code,Screenshot to Code,bridges,core,False,MIT,verified,81810,0,6,2026-11-15T15:07:36Z,0,67.98,2026-12-16T13:44:28+00:00
+yctimlin/mcp_excalidraw,Excalidraw MCP Server,diagrams,core,False,MIT,verified,2757,1,31,2026-11-28T16:29:01Z,0,67.53,2026-12-16T13:44:28+00:00
+jakubkrehel/make-interfaces-feel-better,Make Interfaces Feel Better,skills,core,False,MIT,verified,4629,5,5,2026-12-10T00:44:03Z,0,62.66,2026-12-16T13:44:28+00:00
+velloo-design/velloo,Velloo,canvas,core,False,Apache-2.0,verified,13,61,156,2026-12-15T17:02:40Z,0,62.4,2026-12-16T13:44:28+00:00
+NiazMorshed2007/reanimate,reanimate,skills,core,False,MIT,verified,3993,0,20,2026-10-31T12:49:35Z,0,60.94,2026-12-16T13:44:28+00:00
+LottieFiles/motion-design-skill,Motion Design Skill,skills,core,False,MIT,verified,4616,5,5,2026-11-19T09:52:19Z,0,57.89,2026-12-16T13:44:28+00:00
+Akxan/ppt-agent-skill,PPT Agent Skill,presentations,core,False,MIT,verified,263,11,11,2026-11-18T14:22:26Z,0,51.68,2026-12-16T13:44:28+00:00
+samber/cc-skills,cc-skills,skills,core,False,MIT,verified,387,1,4,2026-12-01T07:41:21Z,0,50.87,2026-12-16T13:44:28+00:00
+Moddingflow/better-design,Better Design,skills,core,False,MIT,verified,132,0,9,2026-10-27T11:01:48Z,0,44.28,2026-12-16T13:44:28+00:00
+Devesh-Shirsath/spotkit,Spotkit,diagrams,core,False,MIT,verified,183,0,4,2026-10-08T10:51:42Z,0,38.78,2026-12-16T13:44:28+00:00
+zarazhangrui/frontend-slides,Frontend Slides,presentations,core,False,MIT,verified,34594,0,0,2026-06-23T20:08:18Z,1,39.86,2026-12-16T13:44:28+00:00
+oso95/scroll-world,Scroll World,skills,core,False,MIT,verified,11883,0,0,2026-07-29T04:22:43Z,1,37.85,2026-12-16T13:44:28+00:00
+GLips/Figma-Context-MCP,Framelink Figma MCP,bridges,core,False,MIT,verified,16450,0,0,2026-06-24T16:12:40Z,1,37.31,2026-12-16T13:44:28+00:00
+grab/cursor-talk-to-figma-mcp,Talk to Figma MCP,bridges,core,False,MIT,verified,7168,0,0,2026-07-26T07:14:26Z,1,35.93,2026-12-16T13:44:28+00:00
+arvindrk/extract-design-system,extract-design-system,design_systems,core,False,MIT,verified,399,0,0,2026-06-19T17:12:24Z,1,24.21,2026-12-16T13:44:28+00:00
+WebPAI/DesignBench,DesignBench,research,research,False,未确认,unverified,62,0,0,2026-07-27T09:47:33Z,1,19.55,2026-12-16T13:44:28+00:00
+JustineBijuPaul/frontend-ai-skills,Frontend AI Skills,skills,core,False,MIT,verified,14,0,0,2026-09-04T16:54:19Z,1,17.38,2026-12-16T13:44:28+00:00
+NoviScl/Design2Code,Design2Code,research,research,False,MIT,verified,606,0,0,2024-11-02T00:37:11Z,2,22.27,2026-12-16T13:44:28+00:00
+DAMO-NLP-SG/WebDesignAgent,WebDesignAgent,research,research,False,Apache-2.0,verified,267,0,0,2024-09-20T15:49:46Z,2,19.43,2026-12-16T13:44:28+00:00
+superdesigndev/superdesign,SuperDesign IDE 扩展（旧版）,historical,historical,False,AGPL-3.0 + 商业条款,custom,7690,0,0,2026-06-29T04:55:31Z,3,34.85,2026-12-16T13:44:28+00:00
+penpot/penpot-mcp,Penpot MCP（旧仓库）,historical,historical,False,MPL-2.0,verified,539,0,0,2026-03-19T12:44:53Z,3,23.08,2026-12-16T13:44:28+00:00
