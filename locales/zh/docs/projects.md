@@ -9,7 +9,7 @@
 
 - 分类：设计 Agent 与原型工作台；核心候选。
 - 适用边界：本地工作流、托管 Cloud 和 Go 套餐分开看；模型、模板和品牌素材的条款另计。
-- 维护状态：近90天有提交；30 天提交 26 次，90 天提交 230 次。
+- 维护状态：近90天有提交；30 天提交 22 次，90 天提交 229 次。
 - 许可：[Apache-2.0](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L30) · [来源2](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L105)。
 
@@ -19,7 +19,7 @@
 
 - 分类：设计 Agent 与原型工作台；核心候选。
 - 适用边界：本地流程依赖 GitHub Copilot app、Git 和 Node.js，官方列出 macOS/Linux；可选的 Replica Hub 由团队托管。
-- 维护状态：近90天有提交；30 天提交 288 次，90 天提交 447 次。
+- 维护状态：近90天有提交；30 天提交 285 次，90 天提交 453 次。
 - 许可：[MIT](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/LICENSE)；开放许可证已核验。MIT 覆盖自有代码；根目录 NOTICE.md 列出 Mona Sans 等字体的 SIL OFL 1.1 许可。
 - 功能核验：2026-11-18；[来源1](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L7) · [来源2](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L53) · [来源3](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/NOTICE.md#L3)。
 
@@ -29,7 +29,7 @@
 
 - 分类：设计 Agent 与原型工作台；核心候选。
 - 适用边界：本地工作区不代表推理完全离线；具体输出格式和能力随模型与发布版本而异。
-- 维护状态：近90天有提交；30 天提交 22 次，90 天提交 107 次。
+- 维护状态：近90天有提交；30 天提交 22 次，90 天提交 105 次。
 - 许可：[MIT](https://github.com/OpenCoworkAI/open-codesign/blob/1779bb5b0f15c734ff8ba06e2eb2463b5578e5b6/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/OpenCoworkAI/open-codesign/blob/1779bb5b0f15c734ff8ba06e2eb2463b5578e5b6/README.md#L7)。
 
@@ -39,7 +39,7 @@
 
 - 分类：设计 Agent 与原型工作台；核心候选。
 - 适用边界：官方 Slack 部署路线依赖 Managed Deep Agents；开源代码不等于托管免费。
-- 维护状态：近90天有提交；30 天提交 35 次，90 天提交 99 次。
+- 维护状态：近90天有提交；30 天提交 34 次，90 天提交 99 次。
 - 许可：[Apache-2.0](https://github.com/langchain-ai/design-agent/blob/8134d7ccdc3f91a0192d45499dc368e9f89d7910/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/langchain-ai/design-agent/blob/8134d7ccdc3f91a0192d45499dc368e9f89d7910/README.md#L26)。
 
@@ -49,7 +49,7 @@
 
 - 分类：设计 Agent 与原型工作台；核心候选。
 - 适用边界：官方部署路线涉及 Vercel 与 AI Gateway；单文件产物不等同于完整产品代码库。
-- 维护状态：近90天有提交；30 天提交 11 次，90 天提交 137 次。
+- 维护状态：近90天有提交；30 天提交 3 次，90 天提交 137 次。
 - 许可：[Apache-2.0](https://github.com/vercel-labs/fx0/blob/ebc177ea055c863f6da50bfe4241fc8381a6b0c8/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/vercel-labs/fx0/blob/ebc177ea055c863f6da50bfe4241fc8381a6b0c8/README.md#L3)。
 
@@ -59,7 +59,7 @@
 
 - 分类：可编辑画布与矢量设计；核心候选。
 - 适用边界：编辑器可独立使用；MCP 属集成能力，不等同于内置生成模型。
-- 维护状态：近90天有提交；30 天提交 651 次，90 天提交 1673 次。
+- 维护状态：近90天有提交；30 天提交 638 次，90 天提交 1686 次。
 - 许可：[MPL-2.0](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/README.md#L47)。
 
@@ -69,19 +69,9 @@
 
 - 分类：可编辑画布与矢量设计；核心候选。
 - 适用边界：仍在开发，具体节点、字体和文件往返保真需按真实文件验证；不是 ZSeven-W 的同名仓库。
-- 维护状态：近90天有提交；30 天提交 666 次，90 天提交 1707 次。
+- 维护状态：近90天有提交；30 天提交 655 次，90 天提交 1703 次。
 - 许可：[MIT](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/README.md#L9)。
-
-## [OpenPencil（ZSeven-W）](https://github.com/ZSeven-W/openpencil)
-
-将自然语言转为画布里的可编辑界面，支持多个 Agent 并行设计和 MCP 操作。
-
-- 分类：可编辑画布与矢量设计；核心候选。
-- 适用边界：模型接入和框架导出需逐项验证；它是独立仓库，不与 open-pencil 合并计算指标。
-- 维护状态：近90天有提交；30 天提交 160 次，90 天提交 836 次。
-- 许可：[MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
-- 功能核验：2026-11-18；[来源1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44)。
 
 ## [Onlook](https://github.com/onlook-dev/onlook)
 
@@ -89,9 +79,19 @@
 
 - 分类：可编辑画布与矢量设计；核心候选。
 - 适用边界：不自带模型；代码许可不覆盖仓库中部分品牌、字体和第三方资产。
-- 维护状态：近90天有提交；30 天提交 205 次，90 天提交 206 次。
+- 维护状态：近90天有提交；30 天提交 222 次，90 天提交 225 次。
 - 许可：[Apache-2.0](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/LICENSE)；开放许可证已核验。Apache-2.0 覆盖源代码，但 README 及 NOTICE 说明部分字体、标识和图像不在代码授权内。
 - 功能核验：2026-11-18；[来源1](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L45) · [来源2](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L148)。
+
+## [OpenPencil（ZSeven-W）](https://github.com/ZSeven-W/openpencil)
+
+将自然语言转为画布里的可编辑界面，支持多个 Agent 并行设计和 MCP 操作。
+
+- 分类：可编辑画布与矢量设计；核心候选。
+- 适用边界：模型接入和框架导出需逐项验证；它是独立仓库，不与 open-pencil 合并计算指标。
+- 维护状态：近90天有提交；30 天提交 170 次，90 天提交 847 次。
+- 许可：[MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
+- 功能核验：2026-11-18；[来源1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44)。
 
 ## [Velloo](https://github.com/velloo-design/velloo)
 
@@ -99,7 +99,7 @@
 
 - 分类：可编辑画布与矢量设计；核心候选。
 - 适用边界：主要针对已有应用的设计迭代；跨框架支持与实际回写效果未测。
-- 维护状态：近90天有提交；30 天提交 62 次，90 天提交 156 次。
+- 维护状态：近90天有提交；30 天提交 54 次，90 天提交 158 次。
 - 许可：[Apache-2.0](https://github.com/velloo-design/velloo/blob/8c1f140049bcc1db4e1d6d5c578eddcd2ef74e4a/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/velloo-design/velloo/blob/8c1f140049bcc1db4e1d6d5c578eddcd2ef74e4a/README.md#L12)。
 
@@ -109,9 +109,19 @@
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：Skill 指导和检查不等于人工设计审查或无障碍认证。
-- 维护状态：近90天有提交；30 天提交 2041 次，90 天提交 3752 次。
+- 维护状态：近90天有提交；30 天提交 1941 次，90 天提交 3710 次。
 - 许可：[Apache-2.0](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/README.md#L3)。
+
+## [Taste Skill](https://github.com/Leonxlnx/taste-skill)
+
+单个 design-taste-frontend 技能（tasteskill 2.5.1）：让 coding agent 用一套设计系统做出 figma.com、x.ai 水准的公司官网，并在无头浏览器的四个断点上自查成品。
+
+- 分类：前端设计、动效与审查 Skills；核心候选。
+- 适用边界：本仓库现在只保留这一个技能，high-end-visual-design、minimalist-ui、imagegen 系列等已迁到作者其他仓库（安装名不变）；脚本需 Node 22+ 与本机 Chrome/Edge/Chromium，可选 ffmpeg 用于 WebP 与手机版裁切；不安装依赖、不需 API key，内置 Wikimedia Commons 照片可离线使用，另取照片或图标要联网；「figma.com / x.ai 水准」是作者自述目标，非第三方评测；README 顶部含赞助商与作者桌面产品 TasteCode 推广，并声明没有官方代币。
+- 维护状态：近90天有提交；30 天提交 1757 次，90 天提交 1945 次。
+- 许可：[MIT](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT（Copyright 2026 Leonxlnx）；内置与抓取的 Wikimedia Commons 照片按各自许可与署名要求核验，迁出的技能仓库与 TasteCode 桌面版各自授权。
+- 功能核验：2026-12-03；[来源1](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L74) · [来源2](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L99) · [来源3](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L144) · [来源4](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L167)。
 
 ## [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
@@ -123,23 +133,13 @@
 - 许可：[MIT](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/README.md#L30)。
 
-## [Taste Skill](https://github.com/Leonxlnx/taste-skill)
-
-单个 design-taste-frontend 技能（tasteskill 2.5.1）：让 coding agent 用一套设计系统做出 figma.com、x.ai 水准的公司官网，并在无头浏览器的四个断点上自查成品。
-
-- 分类：前端设计、动效与审查 Skills；核心候选。
-- 适用边界：本仓库现在只保留这一个技能，high-end-visual-design、minimalist-ui、imagegen 系列等已迁到作者其他仓库（安装名不变）；脚本需 Node 22+ 与本机 Chrome/Edge/Chromium，可选 ffmpeg 用于 WebP 与手机版裁切；不安装依赖、不需 API key，内置 Wikimedia Commons 照片可离线使用，另取照片或图标要联网；「figma.com / x.ai 水准」是作者自述目标，非第三方评测；README 顶部含赞助商与作者桌面产品 TasteCode 推广，并声明没有官方代币。
-- 维护状态：近90天有提交；30 天提交 7 次，90 天提交 162 次。
-- 许可：[MIT](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT（Copyright 2026 Leonxlnx）；内置与抓取的 Wikimedia Commons 照片按各自许可与署名要求核验，迁出的技能仓库与 TasteCode 桌面版各自授权。
-- 功能核验：2026-12-03；[来源1](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L74) · [来源2](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L99) · [来源3](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L144) · [来源4](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#L167)。
-
 ## [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit)
 
 将 OpenDesign 的设计 Skills、品牌设计系统与示例移植到 coding agent 内使用。
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：不是 OpenDesign 桌面应用；示例、品牌资源和生成结果按各自使用条件核验。
-- 维护状态：近90天有提交；30 天提交 359 次，90 天提交 750 次。
+- 维护状态：近90天有提交；30 天提交 364 次，90 天提交 770 次。
 - 许可：[MIT](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/README.md#L7)。
 
@@ -149,7 +149,7 @@
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：规则源于作者的设计工程实践；建议需结合用户测试、减弱动态效果偏好和真实设备表现。
-- 维护状态：近90天有提交；30 天提交 22 次，90 天提交 39 次。
+- 维护状态：近90天有提交；30 天提交 25 次，90 天提交 42 次。
 - 许可：[MIT](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md#L11) · [来源2](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md#L45)。
 
@@ -169,7 +169,7 @@ Together AI 出品的反 AI 味设计技能：从 50 套材料化主题里发三
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：同作者的单技能仓库 make-interfaces-feel-better 已单独收录，两者主题重叠但安装名不同；afk 会在你离开时自行找改进并在分支上实现，upskill 会研究项目与历史 agent 会话来提议技能、hook 与自动化，启用前需确认改动范围与数据边界；技能只给规则与流程，实际效果仍要在真实浏览器、键盘与辅助技术下验证。
-- 维护状态：近90天有提交；30 天提交 39 次，90 天提交 107 次。
+- 维护状态：近90天有提交；30 天提交 27 次，90 天提交 107 次。
 - 许可：[MIT](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；技能引用的外部资源、字体与示例素材，以及作者其他仓库的技能各自授权。
 - 功能核验：2026-12-03；[来源1](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L7) · [来源2](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L19) · [来源3](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L30) · [来源4](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L33)。
 
@@ -189,7 +189,7 @@ Together AI 出品的反 AI 味设计技能：从 50 套材料化主题里发三
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：只提供细节规则与清单，不替代布局与信息架构决策；效果需在真实浏览器、键盘与辅助技术下验证，作者未发布统一评测数据。
-- 维护状态：近90天有提交；30 天提交 4 次，90 天提交 5 次。
+- 维护状态：近90天有提交；30 天提交 4 次，90 天提交 6 次。
 - 许可：[MIT](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；SKILL.md 引用的外部资源、字体与示例素材按各自条款核验。
 - 功能核验：2026-11-26；[来源1](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L7) · [来源2](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L9) · [来源3](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/6d9f2f1df10e8ce2ae1708598a73b0506fb98794/README.md#L14)。
 
@@ -209,7 +209,7 @@ LottieFiles 出的通用动效原则技能：先定时机、缓动、编排与�
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：面向 UI 动效（按钮、卡片、模态、页面转场、微交互、加载/成功/错误态、滚动触发），不是成片渲染工具；技能本身实现无关，要导出 MP4/GIF/WebM/dotLottie/Lottie JSON 需另接 LottieFiles 托管的 Creator MCP 服务，其条款与账号要求另计；原则与查表是经验规则，效果仍需在真实浏览器与辅助技术下验证。
-- 维护状态：近90天有提交；30 天提交 5 次，90 天提交 5 次。
+- 维护状态：近90天有提交；30 天提交 1 次，90 天提交 5 次。
 - 许可：[MIT](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；LottieFiles Creator MCP 是外部托管服务，其服务条款、账号与导出素材授权另计。
 - 功能核验：2026-12-03；[来源1](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L12) · [来源2](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L26) · [来源3](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L50) · [来源4](https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md#L60)。
 
@@ -259,7 +259,7 @@ LottieFiles 出的通用动效原则技能：先定时机、缓动、编排与�
 
 - 分类：设计系统与 DESIGN.md；相邻基础设施。
 - 适用边界：开源的是技能与插件，Stitch 服务能力、账户和用量按服务条款。
-- 维护状态：近90天有提交；30 天提交 81 次，90 天提交 81 次。
+- 维护状态：近90天有提交；30 天提交 79 次，90 天提交 81 次。
 - 许可：[Apache-2.0](https://github.com/google-labs-code/stitch-skills/blob/4cf4db8e4143b09e40f9bc887429d81f41ab3947/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/google-labs-code/stitch-skills/blob/4cf4db8e4143b09e40f9bc887429d81f41ab3947/README.md#L3)。
 
@@ -273,25 +273,25 @@ LottieFiles 出的通用动效原则技能：先定时机、缓动、编排与�
 - 许可：[MIT](https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/VoltAgent/awesome-design-md/blob/fcc70284932276d085f01ef9f83edde90b1258cb/README.md#L30)。
 
-## [Google DESIGN.md](https://github.com/google-labs-code/design.md)
-
-视觉身份描述规范，将机器可读的设计 token 和供 Agent 阅读的设计原则放在同一文件。
-
-- 分类：设计系统与 DESIGN.md；核心候选。
-- 适用边界：它是可移植规范和工具，不是设计 Agent；宿主对规范的支持可能不同。
-- 维护状态：近90天有提交；30 天提交 9 次，90 天提交 14 次。
-- 许可：[Apache-2.0](https://github.com/google-labs-code/design.md/blob/db977b3c1d1f309269f43d5d17ae828d54bd6ae3/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
-- 功能核验：2026-11-18；[来源1](https://github.com/google-labs-code/design.md/blob/db977b3c1d1f309269f43d5d17ae828d54bd6ae3/README.md#L3)。
-
 ## [StyleSeed](https://github.com/bitjaru/styleseed)
 
 为产品生成起步设计系统（外观、配色、字阶、间距、圆角、动效），把决定锁进 STYLESEED.md 与 CSS token，并让 coding agent 在后续每个页面按 74 条 craft rules 和 0–100 打分闸门守住它。
 
 - 分类：设计系统与 DESIGN.md；核心候选。
 - 适用边界：作者的目标是可重复执行专家判断，不宣称当下产出即专家级，分数不替代人工设计验收；README 的 +5.3 分来自 120 个自建渲染单元（Codex 与 Claude Code 分别测评，纯规则不加闸门时结果不稳定），不是第三方基准；安装走 npx skills add 需要 Node.js/npm；核心 skill 声明无运行时依赖，构建与验证所用第三方组件在 THIRD_PARTY.md 逐项列出版本与许可。
-- 维护状态：近90天有提交；30 天提交 23 次，90 天提交 79 次。
+- 维护状态：近90天有提交；30 天提交 21 次，90 天提交 80 次。
 - 许可：[MIT](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；THIRD_PARTY.md 逐项列出构建与验证所用组件及版本（Playwright、TypeScript 为 Apache-2.0，lucide-react 为 ISC，其余 MIT），再分发时按各自许可保留声明。
 - 功能核验：2026-11-26；[来源1](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L7) · [来源2](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L22) · [来源3](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L88) · [来源4](https://github.com/bitjaru/styleseed/blob/6963076194fdefd84933d87a1a4d282fdd0a7b0f/README.md#L216)。
+
+## [Google DESIGN.md](https://github.com/google-labs-code/design.md)
+
+视觉身份描述规范，将机器可读的设计 token 和供 Agent 阅读的设计原则放在同一文件。
+
+- 分类：设计系统与 DESIGN.md；核心候选。
+- 适用边界：它是可移植规范和工具，不是设计 Agent；宿主对规范的支持可能不同。
+- 维护状态：近90天有提交；30 天提交 5 次，90 天提交 14 次。
+- 许可：[Apache-2.0](https://github.com/google-labs-code/design.md/blob/db977b3c1d1f309269f43d5d17ae828d54bd6ae3/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
+- 功能核验：2026-11-18；[来源1](https://github.com/google-labs-code/design.md/blob/db977b3c1d1f309269f43d5d17ae828d54bd6ae3/README.md#L3)。
 
 ## [extract-design-system](https://github.com/arvindrk/extract-design-system)
 
@@ -319,9 +319,19 @@ Figma 官方接入指南，说明 Agent 获取设计上下文及部分远程写�
 
 - 分类：设计转代码与 MCP 桥接；相邻基础设施。
 - 适用边界：仓库是文档，不是可自托管服务；读取、写入、席位与速率限制不同。
-- 维护状态：近90天有提交；30 天提交 10 次，90 天提交 32 次。
+- 维护状态：近90天有提交；30 天提交 11 次，90 天提交 33 次。
 - 许可：[未确认](https://github.com/figma/mcp-server-guide/blob/490a73c7537123cb1f0bcaced658585f0ee32fd9/README.md)；许可待核验。未确认仓库根目录许可证；作为公开参考收录，不视为获得重用授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/figma/mcp-server-guide/blob/490a73c7537123cb1f0bcaced658585f0ee32fd9/README.md#L3)。
+
+## [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP)
+
+向 coding agent 提供 Figma 文件的设计上下文，辅助实现已有界面。
+
+- 分类：设计转代码与 MCP 桥接；核心候选。
+- 适用边界：需要有权限的 Figma 访问；这是上下文桥，不是独立画布或官方托管 MCP。
+- 维护状态：近90天有提交；30 天提交 4 次，90 天提交 4 次。
+- 许可：[MIT](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
+- 功能核验：2026-11-18；[来源1](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/README.md#L28)。
 
 ## [Screenshot to Code](https://github.com/abi/screenshot-to-code)
 
@@ -332,16 +342,6 @@ Figma 官方接入指南，说明 Agent 获取设计上下文及部分远程写�
 - 维护状态：近90天有提交；30 天提交 0 次，90 天提交 6 次。
 - 许可：[MIT](https://github.com/abi/screenshot-to-code/blob/f2e5bbdd1dd5d93c259548d9bccf54e2a5f06a30/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/abi/screenshot-to-code/blob/f2e5bbdd1dd5d93c259548d9bccf54e2a5f06a30/README.md#L3)。
-
-## [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP)
-
-向 coding agent 提供 Figma 文件的设计上下文，辅助实现已有界面。
-
-- 分类：设计转代码与 MCP 桥接；核心候选。
-- 适用边界：需要有权限的 Figma 访问；这是上下文桥，不是独立画布或官方托管 MCP。
-- 维护状态：91–365天未提交；30 天提交 0 次，90 天提交 0 次。
-- 许可：[MIT](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
-- 功能核验：2026-11-18；[来源1](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/README.md#L28)。
 
 ## [Talk to Figma MCP](https://github.com/grab/cursor-talk-to-figma-mcp)
 
@@ -359,7 +359,7 @@ Figma 官方接入指南，说明 Agent 获取设计上下文及部分远程写�
 
 - 分类：图解与视觉表达；核心候选。
 - 适用边界：产物 HTML 可离线打开、查看者无需安装 Archify，但外链网站与地图仍需网络；技能会 GET 固定 manifest 做可选更新提醒（成功检查约 24 小时一次，只暴露普通 HTTP 元数据，不下载也不安装更新）；README 含 PackyCode、Infistar 等 API 转售赞助商；许可现为 Apache-2.0，转换前提交的 MIT 授权继续有效（NOTICE、LICENSE-MIT），DeepSeek Harness 适配器仍为 MIT；软件许可不授予 Archify 商标使用权，也不改变你创作内容的归属。
-- 维护状态：近90天有提交；30 天提交 929 次，90 天提交 2816 次。
+- 维护状态：近90天有提交；30 天提交 885 次，90 天提交 2797 次。
 - 许可：[Apache-2.0 + 历史 MIT 授权、DeepSeek Harness 适配器 MIT](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/NOTICE)；复合/条件许可。当前 LICENSE 为 Apache-2.0；NOTICE 说明转换前提交 82c7e0f089a02a4d514714adf37dc2061682da5f 之前收到的 MIT 贡献与已发布版本保留原条款（LICENSE-MIT），单独版本化的 DeepSeek Harness 适配器仍为 MIT，第三方组件各自许可；再分发需保留 NOTICE 与相应许可文本。
 - 功能核验：2026-12-03；[来源1](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L13) · [来源2](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L15) · [来源3](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L212) · [来源4](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L296) · [来源5](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L567)。
 
@@ -369,7 +369,7 @@ Figma 官方接入指南，说明 Agent 获取设计上下文及部分远程写�
 
 - 分类：图解与视觉表达；核心候选。
 - 适用边界：它是 Agent Skill；导入文件的版权、第三方依赖和可访问性需要单独核对。
-- 维护状态：近90天有提交；30 天提交 196 次，90 天提交 492 次。
+- 维护状态：近90天有提交；30 天提交 196 次，90 天提交 482 次。
 - 许可：[MIT](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/LICENSE)；开放许可证已核验。自有代码采用 MIT；随附依赖另见 THIRD_PARTY_LICENSES.md。
 - 功能核验：2026-11-18；[来源1](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L10) · [来源2](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L51)。
 
