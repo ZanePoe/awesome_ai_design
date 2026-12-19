@@ -9,19 +9,9 @@ Genera prototipos fieles a sistemas de diseño con un coding agent local o con O
 
 - Categoría: Agentes de diseño y bancos de trabajo de prototipos; Candidato principal.
 - Frontera de aplicación: El flujo local, la nube gestionada Cloud y el plan Go se consideran por separado; las condiciones de modelos, plantillas y materiales de marca se cuentan aparte.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 22 commits en 30 días, 229 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 23 commits en 30 días, 228 en 90 días.
 - Licencia: [Apache-2.0](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L30) · [Fuente 2](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L105).
-
-## [GitHub Replica](https://github.com/github/replica)
-
-Genera e itera prototipos interactivos con GitHub Copilot a partir de los componentes, patrones y guías de diseño que el equipo ya tiene.
-
-- Categoría: Agentes de diseño y bancos de trabajo de prototipos; Candidato principal.
-- Frontera de aplicación: El flujo local depende de la app GitHub Copilot, Git y Node.js, con macOS/Linux en la lista oficial; Replica Hub, opcional, lo aloja el propio equipo.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 285 commits en 30 días, 453 en 90 días.
-- Licencia: [MIT](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/LICENSE); Licencia abierta verificada. MIT cubre el código propio; el NOTICE.md de la raíz enumera fuentes como Mona Sans bajo licencia SIL OFL 1.1.
-- Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L7) · [Fuente 2](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L53) · [Fuente 3](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/NOTICE.md#L3).
 
 ## [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign)
 
@@ -29,9 +19,19 @@ Agente de diseño de escritorio local que convierte prompts en artefactos de dis
 
 - Categoría: Agentes de diseño y bancos de trabajo de prototipos; Candidato principal.
 - Frontera de aplicación: Que el espacio de trabajo sea local no implica que la inferencia sea totalmente offline; los formatos de salida y las capacidades varían según el modelo y la versión publicada.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 22 commits en 30 días, 105 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 33 commits en 30 días, 115 en 90 días.
 - Licencia: [MIT](https://github.com/OpenCoworkAI/open-codesign/blob/1779bb5b0f15c734ff8ba06e2eb2463b5578e5b6/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/OpenCoworkAI/open-codesign/blob/1779bb5b0f15c734ff8ba06e2eb2463b5578e5b6/README.md#L7).
+
+## [GitHub Replica](https://github.com/github/replica)
+
+Genera e itera prototipos interactivos con GitHub Copilot a partir de los componentes, patrones y guías de diseño que el equipo ya tiene.
+
+- Categoría: Agentes de diseño y bancos de trabajo de prototipos; Candidato principal.
+- Frontera de aplicación: El flujo local depende de la app GitHub Copilot, Git y Node.js, con macOS/Linux en la lista oficial; Replica Hub, opcional, lo aloja el propio equipo.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 278 commits en 30 días, 458 en 90 días.
+- Licencia: [MIT](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/LICENSE); Licencia abierta verificada. MIT cubre el código propio; el NOTICE.md de la raíz enumera fuentes como Mona Sans bajo licencia SIL OFL 1.1.
+- Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L7) · [Fuente 2](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L53) · [Fuente 3](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/NOTICE.md#L3).
 
 ## [LangChain Content Studio](https://github.com/langchain-ai/design-agent)
 
@@ -59,7 +59,7 @@ Plataforma de diseño colaborativa autoalojable con design tokens, componentes e
 
 - Categoría: Lienzos editables y diseño vectorial; Candidato principal.
 - Frontera de aplicación: El editor puede usarse de forma independiente; MCP es una capacidad de integración, no un modelo generativo integrado.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 638 commits en 30 días, 1686 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 609 commits en 30 días, 1691 en 90 días.
 - Licencia: [MPL-2.0](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/README.md#L47).
 
@@ -69,7 +69,7 @@ Editor de diseño programable con IA, CLI y MCP que puede abrir archivos .fig y 
 
 - Categoría: Lienzos editables y diseño vectorial; Candidato principal.
 - Frontera de aplicación: Sigue en desarrollo; la fidelidad de nodos, fuentes e ida y vuelta de archivos debe verificarse con archivos reales; no es el repositorio homónimo de ZSeven-W.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 655 commits en 30 días, 1703 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 627 commits en 30 días, 1710 en 90 días.
 - Licencia: [MIT](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/README.md#L9).
 
@@ -79,7 +79,7 @@ Editor visual de código local-first en el que trabajan agentes ya existentes de
 
 - Categoría: Lienzos editables y diseño vectorial; Candidato principal.
 - Frontera de aplicación: No incluye modelos propios; la licencia del código no cubre parte de los activos de marca, fuentes y de terceros del repositorio.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 222 commits en 30 días, 225 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 231 commits en 30 días, 235 en 90 días.
 - Licencia: [Apache-2.0](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/LICENSE); Licencia abierta verificada. Apache-2.0 cubre el código fuente, pero el README y NOTICE aclaran que ciertas fuentes, logotipos e imágenes no están bajo la licencia del código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L45) · [Fuente 2](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L148).
 
@@ -89,7 +89,7 @@ Convierte lenguaje natural en interfaces editables sobre el lienzo, con diseño 
 
 - Categoría: Lienzos editables y diseño vectorial; Candidato principal.
 - Frontera de aplicación: La integración de modelos y la exportación a frameworks deben verificarse caso por caso; es un repositorio independiente y sus métricas no se combinan con las de open-pencil.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 170 commits en 30 días, 847 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 165 commits en 30 días, 849 en 90 días.
 - Licencia: [MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44).
 
@@ -109,7 +109,7 @@ Aporta a los coding agents vocabulario de diseño y órdenes de refinado, críti
 
 - Categoría: Skills de diseño front-end, animación y revisión; Candidato principal.
 - Frontera de aplicación: La guía y los chequeos de una Skill no equivalen a una revisión de diseño humana ni a una certificación de accesibilidad.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 1941 commits en 30 días, 3710 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 1931 commits en 30 días, 3715 en 90 días.
 - Licencia: [Apache-2.0](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/README.md#L3).
 
@@ -129,7 +129,7 @@ Agent Skill que sugiere estilo, paletas, tipografía y sistemas de diseño para 
 
 - Categoría: Skills de diseño front-end, animación y revisión; Candidato principal.
 - Frontera de aplicación: Las reglas y los resultados generados son un punto de partida de diseño; la accesibilidad y la implementación final siguen requiriendo pruebas.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 74 commits en 30 días, 117 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 71 commits en 30 días, 119 en 90 días.
 - Licencia: [MIT](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/README.md#L30).
 
@@ -139,7 +139,7 @@ Adapta al coding agent las design Skills, el sistema de diseño de marca y los e
 
 - Categoría: Skills de diseño front-end, animación y revisión; Candidato principal.
 - Frontera de aplicación: No es la aplicación de escritorio de OpenDesign; los ejemplos, los recursos de marca y los resultados generados deben verificarse según sus propias condiciones de uso.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 364 commits en 30 días, 770 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 362 commits en 30 días, 769 en 90 días.
 - Licencia: [MIT](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/README.md#L7).
 
@@ -169,7 +169,7 @@ Dieciséis skills de ingeniería de interfaces: better-interface, better-ui, bet
 
 - Categoría: Skills de diseño front-end, animación y revisión; Candidato principal.
 - Frontera de aplicación: El repositorio de una sola skill del mismo autor, make-interfaces-feel-better, está catalogado aparte; los temas se solapan pero los nombres de instalación difieren. afk sigue trabajando mientras estás fuera, buscando mejoras y construyéndolas en una rama, y upskill estudia el proyecto y tus sesiones previas del agente para proponer skills, hooks y automatizaciones, así que confirma el alcance de los cambios y los límites de datos antes de activarlos. Las skills aportan reglas y proceso; los resultados siguen necesitando verificación en navegadores reales, con teclado y tecnologías de asistencia.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 27 commits en 30 días, 107 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 22 commits en 30 días, 107 en 90 días.
 - Licencia: [MIT](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT; los recursos externos, fuentes y medios de ejemplo citados por las skills, y los otros repositorios de skills del autor, se licencian por separado.
 - Verificación funcional: 2026-12-03; [Fuente 1](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L7) · [Fuente 2](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L19) · [Fuente 3](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L30) · [Fuente 4](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L33).
 
@@ -319,19 +319,9 @@ Guía oficial de integración de Figma que explica cómo obtienen contexto de di
 
 - Categoría: De diseño a código y puentes MCP; Infraestructura adyacente.
 - Frontera de aplicación: El repositorio es documentación, no un servicio autoalojable; lectura, escritura, licencias de usuario y límites de tasa difieren entre sí.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 11 commits en 30 días, 33 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 10 commits en 30 días, 33 en 90 días.
 - Licencia: [Sin confirmar](https://github.com/figma/mcp-server-guide/blob/490a73c7537123cb1f0bcaced658585f0ee32fd9/README.md); Licencia pendiente de verificación. No se confirmó la licencia en la raíz del repositorio; se incluye como referencia pública sin asumir derechos de reutilización.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/figma/mcp-server-guide/blob/490a73c7537123cb1f0bcaced658585f0ee32fd9/README.md#L3).
-
-## [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP)
-
-Aporta a los coding agents el contexto de diseño de los archivos de Figma para ayudar a implementar interfaces ya diseñadas.
-
-- Categoría: De diseño a código y puentes MCP; Candidato principal.
-- Frontera de aplicación: Requiere un acceso a Figma con permisos; es un puente de contexto, no un lienzo independiente ni el MCP oficial gestionado.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 4 commits en 30 días, 4 en 90 días.
-- Licencia: [MIT](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
-- Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/README.md#L28).
 
 ## [Screenshot to Code](https://github.com/abi/screenshot-to-code)
 
@@ -342,6 +332,16 @@ Convierte capturas de pantalla, prototipos, diseños de Figma o grabaciones de p
 - Estado de mantenimiento: Con commits en los últimos 90 días; 0 commits en 30 días, 6 en 90 días.
 - Licencia: [MIT](https://github.com/abi/screenshot-to-code/blob/f2e5bbdd1dd5d93c259548d9bccf54e2a5f06a30/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/abi/screenshot-to-code/blob/f2e5bbdd1dd5d93c259548d9bccf54e2a5f06a30/README.md#L3).
+
+## [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP)
+
+Aporta a los coding agents el contexto de diseño de los archivos de Figma para ayudar a implementar interfaces ya diseñadas.
+
+- Categoría: De diseño a código y puentes MCP; Candidato principal.
+- Frontera de aplicación: Requiere un acceso a Figma con permisos; es un puente de contexto, no un lienzo independiente ni el MCP oficial gestionado.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 4 commits en 30 días, 4 en 90 días.
+- Licencia: [MIT](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/LICENSE); Licencia abierta verificada. Verificado en el archivo de licencia del repositorio; los materiales de terceros, las fuentes, los datos y los servicios gestionados no se licencian automáticamente junto con el código.
+- Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/README.md#L28).
 
 ## [Talk to Figma MCP](https://github.com/grab/cursor-talk-to-figma-mcp)
 
@@ -359,7 +359,7 @@ Convierte una idea, una pregunta o un código base en visuales HTML interactivos
 
 - Categoría: Diagramas y expresión visual; Candidato principal.
 - Frontera de aplicación: El HTML se abre sin conexión y quien lo recibe no necesita instalar Archify, aunque los enlaces a sitios externos y mapas siguen requiriendo red. La skill puede hacer GET de un manifiesto fijo para un recordatorio opcional de actualización (cada 24 horas tras una comprobación correcta, exponiendo solo metadatos HTTP normales, sin descargar ni instalar nada). El README incluye patrocinadores de reventa de API como PackyCode e Infistar. La licencia actual es Apache-2.0 y las concesiones MIT históricas siguen vigentes (NOTICE, LICENSE-MIT), mientras el adaptador DeepSeek Harness sigue en MIT; la licencia no otorga derechos sobre las marcas de Archify ni cambia la titularidad de tu contenido.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 885 commits en 30 días, 2797 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 1238 commits en 30 días, 3209 en 90 días.
 - Licencia: [Apache-2.0 + concesiones MIT históricas, adaptador DeepSeek Harness MIT](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/NOTICE); Licencia compuesta/condicional. La LICENSE actual es Apache-2.0; NOTICE conserva los términos MIT para las contribuciones recibidas antes del commit 82c7e0f089a02a4d514714adf37dc2061682da5f y para las versiones ya publicadas (LICENSE-MIT), el adaptador DeepSeek Harness versionado aparte sigue MIT y los componentes de terceros mantienen sus licencias, así que redistribuir exige conservar NOTICE y los textos correspondientes.
 - Verificación funcional: 2026-12-03; [Fuente 1](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L13) · [Fuente 2](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L15) · [Fuente 3](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L212) · [Fuente 4](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L296) · [Fuente 5](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L567).
 
@@ -369,7 +369,7 @@ Genera diagramas de arquitectura, flujo o datos como HTML/SVG autocontenido con 
 
 - Categoría: Diagramas y expresión visual; Candidato principal.
 - Frontera de aplicación: Es una Agent Skill; los derechos de los archivos importados, las dependencias de terceros y la accesibilidad deben revisarse por separado.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 196 commits en 30 días, 482 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 194 commits en 30 días, 486 en 90 días.
 - Licencia: [MIT](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/LICENSE); Licencia abierta verificada. El código propio usa MIT; para las dependencias incluidas, consulta THIRD_PARTY_LICENSES.md.
 - Verificación funcional: 2026-11-18; [Fuente 1](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L10) · [Fuente 2](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L51).
 
@@ -409,7 +409,7 @@ Skill de Claude Code que reproduce el flujo de un estudio de presentaciones de g
 
 - Categoría: Presentaciones y diseño de documentos; Candidato principal.
 - Frontera de aplicación: Los 26 estilos, los 18 gráficos y el «comparado con marcas de primer nivel» son afirmaciones del autor sin evaluación unificada; exportar SVG/PPTX requiere dependencias como Python ≥3.9 y Node ≥18 y, sin ellas, solo se entrega la vista previa HTML; varios directorios de references provienen de una adaptación de sunbigfly/ppt-agent-skills, así que redistribuir exige conservar el aviso MIT y ATTRIBUTIONS.md; imitar el estilo de marcas reales no otorga derechos sobre sus marcas registradas.
-- Estado de mantenimiento: Con commits en los últimos 90 días; 11 commits en 30 días, 11 en 90 días.
+- Estado de mantenimiento: Con commits en los últimos 90 días; 0 commits en 30 días, 11 en 90 días.
 - Licencia: [MIT](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/LICENSE); Licencia abierta verificada. La LICENSE raíz es MIT, con la línea de copyright que nombra al autor de upstream, sunbigfly (2025); ATTRIBUTIONS.md enumera los subdirectorios de references adaptados de sunbigfly/ppt-agent-skills, por lo que hay que conservar licencia y atribución al redistribuir.
 - Verificación funcional: 2026-11-26; [Fuente 1](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/README.md#L59) · [Fuente 2](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/README.md#L69) · [Fuente 3](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/README.md#L118) · [Fuente 4](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/ATTRIBUTIONS.md#L13).
 

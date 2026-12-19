@@ -9,19 +9,9 @@
 
 - 分类：设计 Agent 与原型工作台；核心候选。
 - 适用边界：本地工作流、托管 Cloud 和 Go 套餐分开看；模型、模板和品牌素材的条款另计。
-- 维护状态：近90天有提交；30 天提交 22 次，90 天提交 229 次。
+- 维护状态：近90天有提交；30 天提交 23 次，90 天提交 228 次。
 - 许可：[Apache-2.0](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L30) · [来源2](https://github.com/nexu-io/open-design/blob/23812a9d081945704e5e1cdd63b41f653c208d9a/README.md#L105)。
-
-## [GitHub Replica](https://github.com/github/replica)
-
-使用团队已有组件、模式和设计指导，通过 GitHub Copilot 生成并迭代交互原型。
-
-- 分类：设计 Agent 与原型工作台；核心候选。
-- 适用边界：本地流程依赖 GitHub Copilot app、Git 和 Node.js，官方列出 macOS/Linux；可选的 Replica Hub 由团队托管。
-- 维护状态：近90天有提交；30 天提交 285 次，90 天提交 453 次。
-- 许可：[MIT](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/LICENSE)；开放许可证已核验。MIT 覆盖自有代码；根目录 NOTICE.md 列出 Mona Sans 等字体的 SIL OFL 1.1 许可。
-- 功能核验：2026-11-18；[来源1](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L7) · [来源2](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L53) · [来源3](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/NOTICE.md#L3)。
 
 ## [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign)
 
@@ -29,9 +19,19 @@
 
 - 分类：设计 Agent 与原型工作台；核心候选。
 - 适用边界：本地工作区不代表推理完全离线；具体输出格式和能力随模型与发布版本而异。
-- 维护状态：近90天有提交；30 天提交 22 次，90 天提交 105 次。
+- 维护状态：近90天有提交；30 天提交 33 次，90 天提交 115 次。
 - 许可：[MIT](https://github.com/OpenCoworkAI/open-codesign/blob/1779bb5b0f15c734ff8ba06e2eb2463b5578e5b6/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/OpenCoworkAI/open-codesign/blob/1779bb5b0f15c734ff8ba06e2eb2463b5578e5b6/README.md#L7)。
+
+## [GitHub Replica](https://github.com/github/replica)
+
+使用团队已有组件、模式和设计指导，通过 GitHub Copilot 生成并迭代交互原型。
+
+- 分类：设计 Agent 与原型工作台；核心候选。
+- 适用边界：本地流程依赖 GitHub Copilot app、Git 和 Node.js，官方列出 macOS/Linux；可选的 Replica Hub 由团队托管。
+- 维护状态：近90天有提交；30 天提交 278 次，90 天提交 458 次。
+- 许可：[MIT](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/LICENSE)；开放许可证已核验。MIT 覆盖自有代码；根目录 NOTICE.md 列出 Mona Sans 等字体的 SIL OFL 1.1 许可。
+- 功能核验：2026-11-18；[来源1](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L7) · [来源2](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/README.md#L53) · [来源3](https://github.com/github/replica/blob/f468721924f63d885343acf61076dacb3c3dafc0/NOTICE.md#L3)。
 
 ## [LangChain Content Studio](https://github.com/langchain-ai/design-agent)
 
@@ -59,7 +59,7 @@
 
 - 分类：可编辑画布与矢量设计；核心候选。
 - 适用边界：编辑器可独立使用；MCP 属集成能力，不等同于内置生成模型。
-- 维护状态：近90天有提交；30 天提交 638 次，90 天提交 1686 次。
+- 维护状态：近90天有提交；30 天提交 609 次，90 天提交 1691 次。
 - 许可：[MPL-2.0](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/penpot/penpot/blob/14abaf93f4ec220970b07e85e915446e7a11150d/README.md#L47)。
 
@@ -69,7 +69,7 @@
 
 - 分类：可编辑画布与矢量设计；核心候选。
 - 适用边界：仍在开发，具体节点、字体和文件往返保真需按真实文件验证；不是 ZSeven-W 的同名仓库。
-- 维护状态：近90天有提交；30 天提交 655 次，90 天提交 1703 次。
+- 维护状态：近90天有提交；30 天提交 627 次，90 天提交 1710 次。
 - 许可：[MIT](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/open-pencil/open-pencil/blob/82e3d6ad5e94a6017c1b55f4fc61c58803063644/README.md#L9)。
 
@@ -79,7 +79,7 @@
 
 - 分类：可编辑画布与矢量设计；核心候选。
 - 适用边界：不自带模型；代码许可不覆盖仓库中部分品牌、字体和第三方资产。
-- 维护状态：近90天有提交；30 天提交 222 次，90 天提交 225 次。
+- 维护状态：近90天有提交；30 天提交 231 次，90 天提交 235 次。
 - 许可：[Apache-2.0](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/LICENSE)；开放许可证已核验。Apache-2.0 覆盖源代码，但 README 及 NOTICE 说明部分字体、标识和图像不在代码授权内。
 - 功能核验：2026-11-18；[来源1](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L45) · [来源2](https://github.com/onlook-dev/onlook/blob/7b17f48c59adb7ac4ec30a6982e4971f22846c2b/README.md#L148)。
 
@@ -89,7 +89,7 @@
 
 - 分类：可编辑画布与矢量设计；核心候选。
 - 适用边界：模型接入和框架导出需逐项验证；它是独立仓库，不与 open-pencil 合并计算指标。
-- 维护状态：近90天有提交；30 天提交 170 次，90 天提交 847 次。
+- 维护状态：近90天有提交；30 天提交 165 次，90 天提交 849 次。
 - 许可：[MIT](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/ZSeven-W/openpencil/blob/2bbc658caba5139cdfeb768b65da7f6f0080a703/README.md#L44)。
 
@@ -109,7 +109,7 @@
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：Skill 指导和检查不等于人工设计审查或无障碍认证。
-- 维护状态：近90天有提交；30 天提交 1941 次，90 天提交 3710 次。
+- 维护状态：近90天有提交；30 天提交 1931 次，90 天提交 3715 次。
 - 许可：[Apache-2.0](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/pbakaus/impeccable/blob/d41d9860b0094dcb68030657da63461212835aaa/README.md#L3)。
 
@@ -129,7 +129,7 @@
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：规则与生成结果是设计起点；无障碍和最终实现仍需测试。
-- 维护状态：近90天有提交；30 天提交 74 次，90 天提交 117 次。
+- 维护状态：近90天有提交；30 天提交 71 次，90 天提交 119 次。
 - 许可：[MIT](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/7436a6e0b6dc3add7c12d5b6ef1ccd3d410dd7fd/README.md#L30)。
 
@@ -139,7 +139,7 @@
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：不是 OpenDesign 桌面应用；示例、品牌资源和生成结果按各自使用条件核验。
-- 维护状态：近90天有提交；30 天提交 364 次，90 天提交 770 次。
+- 维护状态：近90天有提交；30 天提交 362 次，90 天提交 769 次。
 - 许可：[MIT](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/feimacode/open-design-agent-kit/blob/1b3832c3452720f028a96b1bdab805ecc1aa3213/README.md#L7)。
 
@@ -169,7 +169,7 @@ Together AI 出品的反 AI 味设计技能：从 50 套材料化主题里发三
 
 - 分类：前端设计、动效与审查 Skills；核心候选。
 - 适用边界：同作者的单技能仓库 make-interfaces-feel-better 已单独收录，两者主题重叠但安装名不同；afk 会在你离开时自行找改进并在分支上实现，upskill 会研究项目与历史 agent 会话来提议技能、hook 与自动化，启用前需确认改动范围与数据边界；技能只给规则与流程，实际效果仍要在真实浏览器、键盘与辅助技术下验证。
-- 维护状态：近90天有提交；30 天提交 27 次，90 天提交 107 次。
+- 维护状态：近90天有提交；30 天提交 22 次，90 天提交 107 次。
 - 许可：[MIT](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT；技能引用的外部资源、字体与示例素材，以及作者其他仓库的技能各自授权。
 - 功能核验：2026-12-03；[来源1](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L7) · [来源2](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L19) · [来源3](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L30) · [来源4](https://github.com/jakubkrehel/skills/blob/672ae44ace6aaed65b86cbb1e2fd6fbea0e79578/README.md#L33)。
 
@@ -319,19 +319,9 @@ Figma 官方接入指南，说明 Agent 获取设计上下文及部分远程写�
 
 - 分类：设计转代码与 MCP 桥接；相邻基础设施。
 - 适用边界：仓库是文档，不是可自托管服务；读取、写入、席位与速率限制不同。
-- 维护状态：近90天有提交；30 天提交 11 次，90 天提交 33 次。
+- 维护状态：近90天有提交；30 天提交 10 次，90 天提交 33 次。
 - 许可：[未确认](https://github.com/figma/mcp-server-guide/blob/490a73c7537123cb1f0bcaced658585f0ee32fd9/README.md)；许可待核验。未确认仓库根目录许可证；作为公开参考收录，不视为获得重用授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/figma/mcp-server-guide/blob/490a73c7537123cb1f0bcaced658585f0ee32fd9/README.md#L3)。
-
-## [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP)
-
-向 coding agent 提供 Figma 文件的设计上下文，辅助实现已有界面。
-
-- 分类：设计转代码与 MCP 桥接；核心候选。
-- 适用边界：需要有权限的 Figma 访问；这是上下文桥，不是独立画布或官方托管 MCP。
-- 维护状态：近90天有提交；30 天提交 4 次，90 天提交 4 次。
-- 许可：[MIT](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
-- 功能核验：2026-11-18；[来源1](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/README.md#L28)。
 
 ## [Screenshot to Code](https://github.com/abi/screenshot-to-code)
 
@@ -342,6 +332,16 @@ Figma 官方接入指南，说明 Agent 获取设计上下文及部分远程写�
 - 维护状态：近90天有提交；30 天提交 0 次，90 天提交 6 次。
 - 许可：[MIT](https://github.com/abi/screenshot-to-code/blob/f2e5bbdd1dd5d93c259548d9bccf54e2a5f06a30/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
 - 功能核验：2026-11-18；[来源1](https://github.com/abi/screenshot-to-code/blob/f2e5bbdd1dd5d93c259548d9bccf54e2a5f06a30/README.md#L3)。
+
+## [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP)
+
+向 coding agent 提供 Figma 文件的设计上下文，辅助实现已有界面。
+
+- 分类：设计转代码与 MCP 桥接；核心候选。
+- 适用边界：需要有权限的 Figma 访问；这是上下文桥，不是独立画布或官方托管 MCP。
+- 维护状态：近90天有提交；30 天提交 4 次，90 天提交 4 次。
+- 许可：[MIT](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/LICENSE)；开放许可证已核验。核验仓库许可文件；第三方素材、字体、数据及托管服务不随代码许可自动授权。
+- 功能核验：2026-11-18；[来源1](https://github.com/GLips/Figma-Context-MCP/blob/c083d65c7e002923e7cb98f4e3bdafb105e90f6d/README.md#L28)。
 
 ## [Talk to Figma MCP](https://github.com/grab/cursor-talk-to-figma-mcp)
 
@@ -359,7 +359,7 @@ Figma 官方接入指南，说明 Agent 获取设计上下文及部分远程写�
 
 - 分类：图解与视觉表达；核心候选。
 - 适用边界：产物 HTML 可离线打开、查看者无需安装 Archify，但外链网站与地图仍需网络；技能会 GET 固定 manifest 做可选更新提醒（成功检查约 24 小时一次，只暴露普通 HTTP 元数据，不下载也不安装更新）；README 含 PackyCode、Infistar 等 API 转售赞助商；许可现为 Apache-2.0，转换前提交的 MIT 授权继续有效（NOTICE、LICENSE-MIT），DeepSeek Harness 适配器仍为 MIT；软件许可不授予 Archify 商标使用权，也不改变你创作内容的归属。
-- 维护状态：近90天有提交；30 天提交 885 次，90 天提交 2797 次。
+- 维护状态：近90天有提交；30 天提交 1238 次，90 天提交 3209 次。
 - 许可：[Apache-2.0 + 历史 MIT 授权、DeepSeek Harness 适配器 MIT](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/NOTICE)；复合/条件许可。当前 LICENSE 为 Apache-2.0；NOTICE 说明转换前提交 82c7e0f089a02a4d514714adf37dc2061682da5f 之前收到的 MIT 贡献与已发布版本保留原条款（LICENSE-MIT），单独版本化的 DeepSeek Harness 适配器仍为 MIT，第三方组件各自许可；再分发需保留 NOTICE 与相应许可文本。
 - 功能核验：2026-12-03；[来源1](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L13) · [来源2](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L15) · [来源3](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L212) · [来源4](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L296) · [来源5](https://github.com/tt-a1i/archify/blob/3dccf81688933b5a019b2487c806ccf2c54e840b/README.md#L567)。
 
@@ -369,7 +369,7 @@ Figma 官方接入指南，说明 Agent 获取设计上下文及部分远程写�
 
 - 分类：图解与视觉表达；核心候选。
 - 适用边界：它是 Agent Skill；导入文件的版权、第三方依赖和可访问性需要单独核对。
-- 维护状态：近90天有提交；30 天提交 196 次，90 天提交 482 次。
+- 维护状态：近90天有提交；30 天提交 194 次，90 天提交 486 次。
 - 许可：[MIT](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/LICENSE)；开放许可证已核验。自有代码采用 MIT；随附依赖另见 THIRD_PARTY_LICENSES.md。
 - 功能核验：2026-11-18；[来源1](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L10) · [来源2](https://github.com/cathrynlavery/diagram-design/blob/f6db0decea96de66b901331a0f79a8d4b147ebae/README.md#L51)。
 
@@ -409,7 +409,7 @@ GPT Image 生图玩法合集，含 36 种版式的电影级海报设计：按影
 
 - 分类：演示与文档设计；核心候选。
 - 适用边界：26 风格、18 图表与「对标世界级品牌」为作者自述，未做统一评测；导出 SVG/PPTX 需 Python≥3.9 与 Node≥18 等依赖，缺失时只交付 HTML 预览；references 下多个目录来自上游 sunbigfly/ppt-agent-skills 的修改版，再分发需保留 MIT 声明与 ATTRIBUTIONS.md；风格参考真实品牌排版不构成对任何商标的授权。
-- 维护状态：近90天有提交；30 天提交 11 次，90 天提交 11 次。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 11 次。
 - 许可：[MIT](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/LICENSE)；开放许可证已核验。仓库根 LICENSE 为 MIT，版权行署上游作者 sunbigfly（2025）；ATTRIBUTIONS.md 说明 references 的 principles/design-runtime/blocks/page-templates/layouts 等目录来自 sunbigfly/ppt-agent-skills 的修改版，再分发需同时保留许可与署名。
 - 功能核验：2026-11-26；[来源1](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/README.md#L59) · [来源2](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/README.md#L69) · [来源3](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/README.md#L118) · [来源4](https://github.com/Akxan/ppt-agent-skill/blob/e2f97f46a2f92633d3f9b95a1a61b0a668c704b3/ATTRIBUTIONS.md#L13)。
 

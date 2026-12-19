@@ -12,7 +12,7 @@ Here, "AI design" means agents taking part in creating, modifying, reviewing or 
 
 ## Current coverage
 
-**47 projects, of which 4 are user-reference projects and 43 were added in this round.** Feature verification: 2026-12-03; metrics snapshot: `2026-12-18T08:44:45+00:00` (UTC).
+**47 projects, of which 4 are user-reference projects and 43 were added in this round.** Feature verification: 2026-12-03; metrics snapshot: `2026-12-19T08:33:15+00:00` (UTC).
 
 Within each category, projects are first tiered by maintenance status, then ranked by a blend of stars (40%), 90-day default-branch commits (35%) and recency of the last commit (25%). The maintenance score does not represent design quality, model capability, accessibility or production readiness.
 
@@ -22,18 +22,18 @@ Shows only core candidates with a verified open license and commits in the last 
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score |
 | --- | --- | --- | --- | --- | --- |
-| [Impeccable](https://github.com/pbakaus/impeccable) | Design vocabulary, polish, critique and review commands for coding agents iterating on existing interfaces. | 127,906 | 3,710 | 2026-12-18 | 99.9 |
-| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | One skill, design-taste-frontend (tasteskill 2.5.1): it makes coding agents build company sites at the figma.com and x.ai level from a single design system, then checks the result in headless Chrome at four breakpoints. | 130,630 | 1,945 | 2026-12-17 | 99.9 |
-| [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Outputs architecture, flow and data diagrams as self-contained HTML/SVG with brand styling. | 82,784 | 482 | 2026-12-16 | 98.5 |
-| [Penpot](https://github.com/penpot/penpot) | Self-hostable collaborative design platform with design tokens, components and an MCP interface bridging design and code. | 63,592 | 1,686 | 2026-12-18 | 98.4 |
-| [OpenDesign](https://github.com/nexu-io/open-design) | Generate design-system-compliant prototypes with a local coding agent or OpenDesign Cloud, then share and iterate on a team workbench. | 112,655 | 229 | 2026-12-18 | 95.6 |
-| [OpenPencil (open-source design editor)](https://github.com/open-pencil/open-pencil) | Programmable design editor with AI, CLI and MCP that opens .fig and .pen files. | 10,821 | 1,703 | 2026-12-17 | 92.0 |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Agent Skill offering style, color, typography and design-system guidance across multiple front-end stacks. | 165,140 | 117 | 2026-12-18 | 91.8 |
-| [Onlook](https://github.com/onlook-dev/onlook) | Local-first visual code editor in which existing agents such as Claude Code or Codex work inside your project. | 28,378 | 225 | 2026-12-18 | 91.1 |
-| [OpenPencil (AI-native vector design tool)](https://github.com/ZSeven-W/openpencil) | Turns natural language into editable interfaces on the canvas, with parallel multi-agent design and MCP operations. | 7,650 | 847 | 2026-12-17 | 90.9 |
-| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | Ports OpenDesign's design Skills, brand design system and examples for use inside coding agents. | 1,272 | 770 | 2026-12-17 | 84.7 |
-| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | UI and motion Skills for designers and engineers, covering motion choices, review and performance improvements. | 66,470 | 42 | 2026-12-17 | 84.6 |
-| [Hallmark](https://github.com/Nutlope/hallmark) | An anti-AI-slop design skill from Together AI: it deals three of fifty material themes, builds the page around what the product must do, and enforces tiered Floor and Reflex gates on contrast, focus, reduced motion, invented facts and broken phone layouts. | 71,181 | 146 | 2026-11-11 | 83.5 |
+| [Impeccable](https://github.com/pbakaus/impeccable) | Design vocabulary, polish, critique and review commands for coding agents iterating on existing interfaces. | 128,260 | 3,715 | 2026-12-19 | 99.9 |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | One skill, design-taste-frontend (tasteskill 2.5.1): it makes coding agents build company sites at the figma.com and x.ai level from a single design system, then checks the result in headless Chrome at four breakpoints. | 131,130 | 1,945 | 2026-12-17 | 99.6 |
+| [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Outputs architecture, flow and data diagrams as self-contained HTML/SVG with brand styling. | 82,914 | 486 | 2026-12-18 | 99.1 |
+| [Penpot](https://github.com/penpot/penpot) | Self-hostable collaborative design platform with design tokens, components and an MCP interface bridging design and code. | 63,611 | 1,691 | 2026-12-18 | 98.2 |
+| [OpenDesign](https://github.com/nexu-io/open-design) | Generate design-system-compliant prototypes with a local coding agent or OpenDesign Cloud, then share and iterate on a team workbench. | 112,753 | 228 | 2026-12-19 | 95.6 |
+| [OpenPencil (open-source design editor)](https://github.com/open-pencil/open-pencil) | Programmable design editor with AI, CLI and MCP that opens .fig and .pen files. | 10,873 | 1,710 | 2026-12-19 | 92.3 |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Agent Skill offering style, color, typography and design-system guidance across multiple front-end stacks. | 165,465 | 119 | 2026-12-18 | 91.8 |
+| [Onlook](https://github.com/onlook-dev/onlook) | Local-first visual code editor in which existing agents such as Claude Code or Codex work inside your project. | 28,388 | 235 | 2026-12-19 | 91.3 |
+| [OpenPencil (AI-native vector design tool)](https://github.com/ZSeven-W/openpencil) | Turns natural language into editable interfaces on the canvas, with parallel multi-agent design and MCP operations. | 7,668 | 849 | 2026-12-19 | 91.1 |
+| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | Ports OpenDesign's design Skills, brand design system and examples for use inside coding agents. | 1,277 | 769 | 2026-12-17 | 84.5 |
+| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | UI and motion Skills for designers and engineers, covering motion choices, review and performance improvements. | 66,701 | 42 | 2026-12-17 | 84.3 |
+| [Hallmark](https://github.com/Nutlope/hallmark) | An anti-AI-slop design skill from Together AI: it deals three of fifty material themes, builds the page around what the product must do, and enforces tiered Floor and Reflex gates on contrast, focus, reduced motion, invented facts and broken phone layouts. | 71,345 | 146 | 2026-11-11 | 83.3 |
 
 ## Category index
 
@@ -41,11 +41,11 @@ Shows only core candidates with a verified open license and commits in the last 
 
 | Category | Count | Top projects by maintenance rank |
 | --- | --- | --- |
-| Design agents and prototyping workbenches | 5 | OpenDesign, GitHub Replica, Open CoDesign |
+| Design agents and prototyping workbenches | 5 | OpenDesign, Open CoDesign, GitHub Replica |
 | Editable canvas and vector design | 5 | Penpot, OpenPencil (open-source design editor), Onlook |
 | Front-end design, motion and review Skills | 15 | Impeccable, Taste Skill, UI UX Pro Max |
 | Design systems and DESIGN.md | 5 | Stitch Design Skills, Awesome DESIGN.md, StyleSeed |
-| Design-to-code and MCP bridges | 5 | AI Website Cloner Template, Figma MCP Server Guide, Framelink Figma MCP |
+| Design-to-code and MCP bridges | 5 | AI Website Cloner Template, Figma MCP Server Guide, Screenshot to Code |
 | Diagrams and visual expression | 4 | Archify, Diagram Design, Excalidraw MCP Server |
 | Graphic and image design | 1 | Vane GPT Image Skills |
 | Presentations and document design | 2 | PPT Agent Skill, Frontend Slides |
@@ -56,83 +56,83 @@ Shows only core candidates with a verified open license and commits in the last 
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenDesign](https://github.com/nexu-io/open-design) · ★User reference | Generate design-system-compliant prototypes with a local coding agent or OpenDesign Cloud, then share and iterate on a team workbench. | 112,655 | 229 | 2026-12-18 | 95.6 | Apache-2.0 |
-| [GitHub Replica](https://github.com/github/replica) · ★User reference | Generate and iterate interactive prototypes with GitHub Copilot using the team's existing components, patterns and design guidance. | 617 | 453 | 2026-12-18 | 81.7 | MIT |
-| [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | Local desktop design agent that turns prompts into previewable design artifacts and lets you connect models of your choice. | 8,358 | 105 | 2026-12-08 | 80.0 | MIT |
-| [LangChain Content Studio](https://github.com/langchain-ai/design-agent) | Brand design agent for teams that receives assets and requests from Slack and delivers wireframes, presentations or dynamic content. | 836 | 99 | 2026-12-14 | 73.3 | Apache-2.0 |
-| [fx0](https://github.com/vercel-labs/fx0) | Lightweight design agent built on libfx that iterates through natural language and exports single-file HTML pages. | 450 | 137 | 2026-12-14 | 73.0 | Apache-2.0 |
+| [OpenDesign](https://github.com/nexu-io/open-design) · ★User reference | Generate design-system-compliant prototypes with a local coding agent or OpenDesign Cloud, then share and iterate on a team workbench. | 112,753 | 228 | 2026-12-19 | 95.6 | Apache-2.0 |
+| [Open CoDesign](https://github.com/OpenCoworkAI/open-codesign) | Local desktop design agent that turns prompts into previewable design artifacts and lets you connect models of your choice. | 8,359 | 115 | 2026-12-19 | 83.1 | MIT |
+| [GitHub Replica](https://github.com/github/replica) · ★User reference | Generate and iterate interactive prototypes with GitHub Copilot using the team's existing components, patterns and design guidance. | 650 | 458 | 2026-12-18 | 81.9 | MIT |
+| [LangChain Content Studio](https://github.com/langchain-ai/design-agent) | Brand design agent for teams that receives assets and requests from Slack and delivers wireframes, presentations or dynamic content. | 838 | 99 | 2026-12-14 | 73.1 | Apache-2.0 |
+| [fx0](https://github.com/vercel-labs/fx0) | Lightweight design agent built on libfx that iterates through natural language and exports single-file HTML pages. | 450 | 137 | 2026-12-14 | 72.7 | Apache-2.0 |
 
 ### Editable canvas and vector design
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Penpot](https://github.com/penpot/penpot) | Self-hostable collaborative design platform with design tokens, components and an MCP interface bridging design and code. | 63,592 | 1,686 | 2026-12-18 | 98.4 | MPL-2.0 |
-| [OpenPencil (open-source design editor)](https://github.com/open-pencil/open-pencil) | Programmable design editor with AI, CLI and MCP that opens .fig and .pen files. | 10,821 | 1,703 | 2026-12-17 | 92.0 | MIT |
-| [Onlook](https://github.com/onlook-dev/onlook) | Local-first visual code editor in which existing agents such as Claude Code or Codex work inside your project. | 28,378 | 225 | 2026-12-18 | 91.1 | Apache-2.0 |
-| [OpenPencil (AI-native vector design tool)](https://github.com/ZSeven-W/openpencil) | Turns natural language into editable interfaces on the canvas, with parallel multi-agent design and MCP operations. | 7,650 | 847 | 2026-12-17 | 90.9 | MIT |
-| [Velloo](https://github.com/velloo-design/velloo) | Lets coding agents explore multiple directions on a local canvas using existing app components, then write the chosen design back into the app. | 14 | 158 | 2026-12-17 | 62.8 | Apache-2.0 |
+| [Penpot](https://github.com/penpot/penpot) | Self-hostable collaborative design platform with design tokens, components and an MCP interface bridging design and code. | 63,611 | 1,691 | 2026-12-18 | 98.2 | MPL-2.0 |
+| [OpenPencil (open-source design editor)](https://github.com/open-pencil/open-pencil) | Programmable design editor with AI, CLI and MCP that opens .fig and .pen files. | 10,873 | 1,710 | 2026-12-19 | 92.3 | MIT |
+| [Onlook](https://github.com/onlook-dev/onlook) | Local-first visual code editor in which existing agents such as Claude Code or Codex work inside your project. | 28,388 | 235 | 2026-12-19 | 91.3 | Apache-2.0 |
+| [OpenPencil (AI-native vector design tool)](https://github.com/ZSeven-W/openpencil) | Turns natural language into editable interfaces on the canvas, with parallel multi-agent design and MCP operations. | 7,668 | 849 | 2026-12-19 | 91.1 | MIT |
+| [Velloo](https://github.com/velloo-design/velloo) | Lets coding agents explore multiple directions on a local canvas using existing app components, then write the chosen design back into the app. | 14 | 158 | 2026-12-17 | 62.6 | Apache-2.0 |
 
 ### Front-end design, motion and review Skills
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Impeccable](https://github.com/pbakaus/impeccable) | Design vocabulary, polish, critique and review commands for coding agents iterating on existing interfaces. | 127,906 | 3,710 | 2026-12-18 | 99.9 | Apache-2.0 |
-| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | One skill, design-taste-frontend (tasteskill 2.5.1): it makes coding agents build company sites at the figma.com and x.ai level from a single design system, then checks the result in headless Chrome at four breakpoints. | 130,630 | 1,945 | 2026-12-17 | 99.9 | MIT |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Agent Skill offering style, color, typography and design-system guidance across multiple front-end stacks. | 165,140 | 117 | 2026-12-18 | 91.8 | MIT |
-| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | Ports OpenDesign's design Skills, brand design system and examples for use inside coding agents. | 1,272 | 770 | 2026-12-17 | 84.7 | MIT |
-| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) · ★User reference | UI and motion Skills for designers and engineers, covering motion choices, review and performance improvements. | 66,470 | 42 | 2026-12-17 | 84.6 | MIT |
-| [Hallmark](https://github.com/Nutlope/hallmark) | An anti-AI-slop design skill from Together AI: it deals three of fifty material themes, builds the page around what the product must do, and enforces tiered Floor and Reflex gates on contrast, focus, reduced motion, invented facts and broken phone layouts. | 71,181 | 146 | 2026-11-11 | 83.5 | MIT |
-| [Jakub Krehel Skills](https://github.com/jakubkrehel/skills) | Sixteen interface-engineering skills: better-interface, better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout and better-writing review and fix screens, interface-review checks branches and pull requests, break, state-machine and variant stress-test components, and build-design implements from a Figma file or design image. | 14,293 | 107 | 2026-12-12 | 83.1 | MIT |
-| [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) · License caution | A logo-design skill running from brief to deliverable SVG and brand guidelines, with a 1,400+ real-logo reference library, geometry and optical correction rules and dependency-free Python checks. | 9,571 | 33 | 2026-12-07 | 73.9 | MIT (code and skills) + third-party trademarked logo library excluded |
-| [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) | An agent skill for the small details that make interfaces feel better: animation, typography, icons, hover states, optical alignment and concentric radii, installed with one skills CLI command. | 4,644 | 6 | 2026-12-18 | 65.2 | MIT |
-| [reanimate](https://github.com/NiazMorshed2007/reanimate) | A Claude Code skill for reverse-engineering web motion: record a reference site, screen recording or GIF, break it down frame by frame into timing, easing and stagger tables, rebuild it with the project's existing CSS, Framer Motion, GSAP or three.js, then record again to compare pixels and timing. | 4,056 | 20 | 2026-10-31 | 60.7 | MIT |
-| [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) | A general-purpose motion-design skill from LottieFiles: establish timing, easing, choreography and emotional intent before coding, with an eight-step checklist, motion archetypes, duration/easing lookup tables and a UI-focused take on Disney's 12 principles. | 4,701 | 5 | 2026-11-19 | 57.6 | MIT |
-| [cc-skills](https://github.com/samber/cc-skills) | Cross-domain collection of agent skills loaded on demand; its frontend-design-deslop skill strips the generic AI look from web frontends. | 388 | 4 | 2026-12-01 | 50.5 | MIT |
-| [Better Design](https://github.com/Moddingflow/better-design) | A repeatable interface-design process for coding agents: product-specific art direction, a shared DESIGN.md, measured typography and control specs, plus validation scripts and a clickable demo. | 130 | 9 | 2026-10-27 | 44.0 | MIT |
-| [Scroll World](https://github.com/oso95/scroll-world) | Turns any brand into a scroll-scrubbed fly-through landing page: AI-generated isometric scene stills and camera-flight clips are frame-locked into one seamless long take, and scrolling only drives the timeline. | 11,911 | 0 | 2026-07-29 | 37.8 | MIT |
-| [Frontend AI Skills](https://github.com/JustineBijuPaul/frontend-ai-skills) | Modular front-end Skills loaded on demand, covering motion, interaction, accessibility and related topics. | 14 | 0 | 2026-09-04 | 17.2 | MIT |
+| [Impeccable](https://github.com/pbakaus/impeccable) | Design vocabulary, polish, critique and review commands for coding agents iterating on existing interfaces. | 128,260 | 3,715 | 2026-12-19 | 99.9 | Apache-2.0 |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | One skill, design-taste-frontend (tasteskill 2.5.1): it makes coding agents build company sites at the figma.com and x.ai level from a single design system, then checks the result in headless Chrome at four breakpoints. | 131,130 | 1,945 | 2026-12-17 | 99.6 | MIT |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Agent Skill offering style, color, typography and design-system guidance across multiple front-end stacks. | 165,465 | 119 | 2026-12-18 | 91.8 | MIT |
+| [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | Ports OpenDesign's design Skills, brand design system and examples for use inside coding agents. | 1,277 | 769 | 2026-12-17 | 84.5 | MIT |
+| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) · ★User reference | UI and motion Skills for designers and engineers, covering motion choices, review and performance improvements. | 66,701 | 42 | 2026-12-17 | 84.3 | MIT |
+| [Hallmark](https://github.com/Nutlope/hallmark) | An anti-AI-slop design skill from Together AI: it deals three of fifty material themes, builds the page around what the product must do, and enforces tiered Floor and Reflex gates on contrast, focus, reduced motion, invented facts and broken phone layouts. | 71,345 | 146 | 2026-11-11 | 83.3 | MIT |
+| [Jakub Krehel Skills](https://github.com/jakubkrehel/skills) | Sixteen interface-engineering skills: better-interface, better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout and better-writing review and fix screens, interface-review checks branches and pull requests, break, state-machine and variant stress-test components, and build-design implements from a Figma file or design image. | 14,312 | 107 | 2026-12-12 | 82.8 | MIT |
+| [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) · License caution | A logo-design skill running from brief to deliverable SVG and brand guidelines, with a 1,400+ real-logo reference library, geometry and optical correction rules and dependency-free Python checks. | 9,624 | 33 | 2026-12-07 | 73.7 | MIT (code and skills) + third-party trademarked logo library excluded |
+| [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) | An agent skill for the small details that make interfaces feel better: animation, typography, icons, hover states, optical alignment and concentric radii, installed with one skills CLI command. | 4,656 | 6 | 2026-12-18 | 64.9 | MIT |
+| [reanimate](https://github.com/NiazMorshed2007/reanimate) | A Claude Code skill for reverse-engineering web motion: record a reference site, screen recording or GIF, break it down frame by frame into timing, easing and stagger tables, rebuild it with the project's existing CSS, Framer Motion, GSAP or three.js, then record again to compare pixels and timing. | 4,089 | 20 | 2026-10-31 | 60.6 | MIT |
+| [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) | A general-purpose motion-design skill from LottieFiles: establish timing, easing, choreography and emotional intent before coding, with an eight-step checklist, motion archetypes, duration/easing lookup tables and a UI-focused take on Disney's 12 principles. | 4,745 | 5 | 2026-11-19 | 57.4 | MIT |
+| [cc-skills](https://github.com/samber/cc-skills) | Cross-domain collection of agent skills loaded on demand; its frontend-design-deslop skill strips the generic AI look from web frontends. | 387 | 4 | 2026-12-01 | 50.2 | MIT |
+| [Better Design](https://github.com/Moddingflow/better-design) | A repeatable interface-design process for coding agents: product-specific art direction, a shared DESIGN.md, measured typography and control specs, plus validation scripts and a clickable demo. | 130 | 9 | 2026-10-27 | 43.8 | MIT |
+| [Scroll World](https://github.com/oso95/scroll-world) | Turns any brand into a scroll-scrubbed fly-through landing page: AI-generated isometric scene stills and camera-flight clips are frame-locked into one seamless long take, and scrolling only drives the timeline. | 11,926 | 0 | 2026-07-29 | 37.7 | MIT |
+| [Frontend AI Skills](https://github.com/JustineBijuPaul/frontend-ai-skills) | Modular front-end Skills loaded on demand, covering motion, interaction, accessibility and related topics. | 14 | 0 | 2026-09-04 | 17.1 | MIT |
 
 ### Design systems and DESIGN.md
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Stitch Design Skills](https://github.com/google-labs-code/stitch-skills) | Official skills and plugins collection for Google Stitch, connecting agents to its design workflow. | 18,382 | 81 | 2026-12-16 | 83.5 | Apache-2.0 |
-| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | Collection of reusable DESIGN.md reference documents giving agents brand style, typography, color and component conventions. | 142,214 | 13 | 2026-12-11 | 78.0 | MIT |
-| [StyleSeed](https://github.com/bitjaru/styleseed) | Builds a starting design system for a product (look, palette, type scale, spacing, radius, motion), locks the decisions in STYLESEED.md and CSS tokens, and keeps a coding agent to them on every screen through 74 craft rules and a 0-100 scored gate. | 1,109 | 80 | 2026-12-18 | 74.0 | MIT |
-| [Google DESIGN.md](https://github.com/google-labs-code/design.md) | Visual-identity specification that puts machine-readable design tokens and agent-readable design principles in one file. | 30,076 | 14 | 2026-12-09 | 73.8 | Apache-2.0 |
-| [extract-design-system](https://github.com/arvindrk/extract-design-system) | Reverse-engineers design tokens - colors, typography, spacing, radius and shadows - from any public website and emits W3C-compatible tokens.json plus a CSS custom-properties file. | 404 | 0 | 2026-06-19 | 24.2 | MIT |
+| [Stitch Design Skills](https://github.com/google-labs-code/stitch-skills) | Official skills and plugins collection for Google Stitch, connecting agents to its design workflow. | 18,454 | 81 | 2026-12-16 | 83.3 | Apache-2.0 |
+| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | Collection of reusable DESIGN.md reference documents giving agents brand style, typography, color and component conventions. | 142,617 | 13 | 2026-12-11 | 77.8 | MIT |
+| [StyleSeed](https://github.com/bitjaru/styleseed) | Builds a starting design system for a product (look, palette, type scale, spacing, radius, motion), locks the decisions in STYLESEED.md and CSS tokens, and keeps a coding agent to them on every screen through 74 craft rules and a 0-100 scored gate. | 1,110 | 80 | 2026-12-18 | 73.8 | MIT |
+| [Google DESIGN.md](https://github.com/google-labs-code/design.md) | Visual-identity specification that puts machine-readable design tokens and agent-readable design principles in one file. | 30,094 | 14 | 2026-12-09 | 73.5 | Apache-2.0 |
+| [extract-design-system](https://github.com/arvindrk/extract-design-system) | Reverse-engineers design tokens - colors, typography, spacing, radius and shadows - from any public website and emits W3C-compatible tokens.json plus a CSS custom-properties file. | 406 | 0 | 2026-06-19 | 24.2 | MIT |
 
 ### Design-to-code and MCP bridges
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [AI Website Cloner Template](https://github.com/JCodesMore/ai-website-cloner-template) | Give a coding agent a URL and it recreates the site as editable Next.js 16, shadcn/ui and Tailwind v4 code through four steps: map, observe, build, compare. | 41,283 | 22 | 2026-12-12 | 78.0 | MIT |
-| [Figma MCP Server Guide](https://github.com/figma/mcp-server-guide) · License caution | Official Figma integration guide describing how agents obtain design context and some remote write workflows. | 2,643 | 33 | 2026-12-17 | 72.0 | Unverified |
-| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) | Provides coding agents with design context from Figma files to help implement existing interfaces. | 16,458 | 4 | 2026-12-17 | 67.7 | MIT |
-| [Screenshot to Code](https://github.com/abi/screenshot-to-code) | Uses models to turn screenshots, prototypes, Figma designs or screen recordings into interface code. | 81,840 | 6 | 2026-11-15 | 67.6 | MIT |
-| [Talk to Figma MCP](https://github.com/grab/cursor-talk-to-figma-mcp) | Lets agents read and modify Figma designs through an MCP server, a Figma plugin and a WebSocket bridge. | 7,170 | 0 | 2026-07-26 | 35.8 | MIT |
+| [AI Website Cloner Template](https://github.com/JCodesMore/ai-website-cloner-template) | Give a coding agent a URL and it recreates the site as editable Next.js 16, shadcn/ui and Tailwind v4 code through four steps: map, observe, build, compare. | 41,313 | 22 | 2026-12-12 | 77.7 | MIT |
+| [Figma MCP Server Guide](https://github.com/figma/mcp-server-guide) · License caution | Official Figma integration guide describing how agents obtain design context and some remote write workflows. | 2,645 | 33 | 2026-12-17 | 71.8 | Unverified |
+| [Screenshot to Code](https://github.com/abi/screenshot-to-code) | Uses models to turn screenshots, prototypes, Figma designs or screen recordings into interface code. | 81,846 | 6 | 2026-11-15 | 67.5 | MIT |
+| [Framelink Figma MCP](https://github.com/GLips/Figma-Context-MCP) | Provides coding agents with design context from Figma files to help implement existing interfaces. | 16,459 | 4 | 2026-12-17 | 67.4 | MIT |
+| [Talk to Figma MCP](https://github.com/grab/cursor-talk-to-figma-mcp) | Lets agents read and modify Figma designs through an MCP server, a Figma plugin and a WebSocket bridge. | 7,172 | 0 | 2026-07-26 | 35.8 | MIT |
 
 ### Diagrams and visual expression
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Archify](https://github.com/tt-a1i/archify) · License caution | Turns an idea, a question or a codebase into interactive HTML visuals: 10 diagram types, one-page answers in 4 styles, architecture diagnosis and story walkthroughs with 1080p video, delivered as a self-contained HTML file. | 111,994 | 2,797 | 2026-12-18 | 100.0 | Apache-2.0 + historical MIT grants, DeepSeek Harness adapter MIT |
-| [Diagram Design](https://github.com/cathrynlavery/diagram-design) · ★User reference | Outputs architecture, flow and data diagrams as self-contained HTML/SVG with brand styling. | 82,784 | 482 | 2026-12-16 | 98.5 | MIT |
-| [Excalidraw MCP Server](https://github.com/yctimlin/mcp_excalidraw) | Provides a readable, writable Excalidraw canvas that modifies and saves diagrams via CLI, Skill or MCP. | 2,763 | 31 | 2026-11-28 | 67.1 | MIT |
-| [Spotkit](https://github.com/Devesh-Shirsath/spotkit) | A Claude Code skill that turns a feature description into real SVG abstract product illustrations, first working out what the feature does and which relationship it expresses, then picking 2-5 UI primitives and a layout. | 183 | 4 | 2026-10-08 | 38.5 | MIT |
+| [Archify](https://github.com/tt-a1i/archify) · License caution | Turns an idea, a question or a codebase into interactive HTML visuals: 10 diagram types, one-page answers in 4 styles, architecture diagnosis and story walkthroughs with 1080p video, delivered as a self-contained HTML file. | 112,225 | 3,209 | 2026-12-19 | 100.0 | Apache-2.0 + historical MIT grants, DeepSeek Harness adapter MIT |
+| [Diagram Design](https://github.com/cathrynlavery/diagram-design) · ★User reference | Outputs architecture, flow and data diagrams as self-contained HTML/SVG with brand styling. | 82,914 | 486 | 2026-12-18 | 99.1 | MIT |
+| [Excalidraw MCP Server](https://github.com/yctimlin/mcp_excalidraw) | Provides a readable, writable Excalidraw canvas that modifies and saves diagrams via CLI, Skill or MCP. | 2,765 | 31 | 2026-11-28 | 66.9 | MIT |
+| [Spotkit](https://github.com/Devesh-Shirsath/spotkit) | A Claude Code skill that turns a feature description into real SVG abstract product illustrations, first working out what the feature does and which relationship it expresses, then picking 2-5 UI primitives and a layout. | 183 | 4 | 2026-10-08 | 38.4 | MIT |
 
 ### Graphic and image design
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Vane GPT Image Skills](https://github.com/VaneAi888/vane-gpt-image-skills) | A collection of GPT Image skills including a cinematic poster designer with 36 layouts: it picks composition and typographic hierarchy from the film's mood, story and assets, and delivers a plan, a copy-ready prompt or an actual image. | 2,501 | 53 | 2026-12-03 | 70.9 | MIT |
+| [Vane GPT Image Skills](https://github.com/VaneAi888/vane-gpt-image-skills) | A collection of GPT Image skills including a cinematic poster designer with 36 layouts: it picks composition and typographic hierarchy from the film's mood, story and assets, and delivers a plan, a copy-ready prompt or an actual image. | 2,552 | 53 | 2026-12-03 | 70.7 | MIT |
 
 ### Presentations and document design
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [PPT Agent Skill](https://github.com/Akxan/ppt-agent-skill) | A Claude Code Skill that runs the workflow of a high-end presentation studio: research, source gathering, outline, deck plan, HTML slide design, then post-processing into SVG and editable PPTX, from one sentence to a deliverable deck. | 268 | 11 | 2026-11-18 | 51.4 | MIT |
-| [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | A coding-agent skill for HTML presentations: single files with inline CSS and JS and zero dependencies, three visual style previews before the deck is built, PowerPoint-to-web conversion and a PDF export script. | 34,710 | 0 | 2026-06-23 | 39.8 | MIT |
+| [PPT Agent Skill](https://github.com/Akxan/ppt-agent-skill) | A Claude Code Skill that runs the workflow of a high-end presentation studio: research, source gathering, outline, deck plan, HTML slide design, then post-processing into SVG and editable PPTX, from one sentence to a deliverable deck. | 271 | 11 | 2026-11-18 | 51.2 | MIT |
+| [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | A coding-agent skill for HTML presentations: single files with inline CSS and JS and zero dependencies, three visual style previews before the deck is built, PowerPoint-to-web conversion and a PDF export script. | 34,752 | 0 | 2026-06-23 | 39.8 | MIT |
 
 ### Papers, benchmarks and datasets
 
@@ -146,8 +146,8 @@ Shows only core candidates with a verified open license and commits in the last 
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [SuperDesign IDE Extension (legacy)](https://github.com/superdesigndev/superdesign) · Archived/historical · License caution | IDE interface-design extension preserving the original open code; the current same-name product is now a web app. | 7,698 | 0 | 2026-06-29 | 34.8 | AGPL-3.0 + commercial terms |
-| [Penpot MCP Server (archived repository)](https://github.com/penpot/penpot-mcp) · Archived/historical | The contents of this historical standalone repository have been merged into the mcp directory of the main Penpot repository. | 539 | 0 | 2026-03-19 | 23.1 | MPL-2.0 |
+| [SuperDesign IDE Extension (legacy)](https://github.com/superdesigndev/superdesign) · Archived/historical · License caution | IDE interface-design extension preserving the original open code; the current same-name product is now a web app. | 7,715 | 0 | 2026-06-29 | 34.8 | AGPL-3.0 + commercial terms |
+| [Penpot MCP Server (archived repository)](https://github.com/penpot/penpot-mcp) · Archived/historical | The contents of this historical standalone repository have been merged into the mcp directory of the main Penpot repository. | 538 | 0 | 2026-03-19 | 23.0 | MPL-2.0 |
 
 ## How to choose
 
